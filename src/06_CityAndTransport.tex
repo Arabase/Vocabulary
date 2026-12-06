@@ -1,0 +1,87 @@
+\documentclass[a4paper,12pt,portrait]{article}
+
+\usepackage[portrait, top=0.35cm, bottom=0.35cm, left=0.7cm, right=0.7cm]{geometry}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+% Scale=1.17 дает ~14pt для арабского текста относительно 12pt
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
+
+\usepackage{array}
+
+\renewcommand{\arraystretch}{0.96}
+\setlength{\tabcolsep}{3.5pt}
+
+\newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
+\newcommand{\sep}{\textrussian{\,/\,}}
+\newcommand{\vb}[2]{\ar{#2} \sep{} \ar{#1}}
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\normalsize \textbf{Тема №6: Город и транспорт} (\ar{الْمَدِينَةُ وَالْمُوَاصَلَاتُ})}
+	\end{center}
+	
+	\vspace{-0.25cm}
+	
+	\noindent
+	\begin{tabular}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+			>{\centering\arraybackslash}m{4.1cm} | % 2. Мн. число / Масдар
+			>{\centering\arraybackslash}m{4.4cm} | % 3. Ед. число / Глагол
+			>{\raggedright\arraybackslash}m{4.8cm} | % 4. Перевод
+			>{\raggedright\arraybackslash}m{4.6cm}|} % 5. Примечание / Масдар
+		\hline
+		\textbf{№} & 
+		\textbf{Мн. ч. \sep{} Масдар} \newline \scriptsize (\ar{الْجَمْعُ \sep{} الْمَصْدَرُ}) & 
+		\textbf{Ед. ч. \sep{} Глагол} \newline \scriptsize (\ar{الْمُفْرَدُ \sep{} الْفِعْلُ}) & 
+		\textbf{Перевод} & 
+		\textbf{Примечание} \newline \scriptsize (или перевод масдара) \\
+		\hline
+		\hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{1. Город, улицы и здания} (\ar{الْمَدِينَةُ وَالشَّوَارِعُ وَالْمَبَانِي})} \\ \hline
+		1 & \ar{مُدُنٌ} & \ar{مَدِينَةٌ} & город & \scriptsize деревня: \ar{قَرْيَةٌ} (мн. \ar{قُرًى}) \\ \hline
+		2 & \ar{شَوَارِعُ} & \ar{شَارِعٌ} & улица & \scriptsize проспект: \ar{جَادَّةٌ} \\ \hline
+		3 & \ar{طُرُقٌ} & \ar{طَرِيقٌ} & дорога, путь & \scriptsize м. или ж. род \\ \hline
+		4 & \ar{مَيَادِينُ} & \ar{مَيْدَانٌ} & площадь & \scriptsize также: \ar{سَاحَةٌ} (мн. \ar{سَاحَاتٌ}) \\ \hline
+		5 & \ar{أَحْيَاءٌ} & \ar{حَيٌّ} & район, квартал & \scriptsize также значит «живой» \\ \hline
+		6 & \ar{مَبَانٍ} & \ar{مَبْنًى} & здание, строение & \scriptsize также: \ar{عِمَارَةٌ} (многоэт. дом) \\ \hline
+		7 & \ar{مَسَاجِدُ} & \ar{مَسْجِدٌ} & мечеть & \scriptsize имя места от \ar{س ج د} \\ \hline
+		8 & \ar{مُسْتَشْفَيَاتٌ} & \ar{مُسْتَشْفًى} & больница & \scriptsize имя места X породы (\ar{ش ف ي}) \\ \hline
+		9 & \ar{مَدَارِسُ} & \ar{مَدْرَسَةٌ} & школа & \scriptsize университет: \ar{جَامِعَةٌ} \\ \hline
+		10 & \ar{مَطَاعِمُ} & \ar{مَطْعَمٌ} & ресторан, столовая & \scriptsize имя места от \ar{ط ع م} \\ \hline
+		11 & \ar{فَنَادِقُ} & \ar{فُنْدُقٌ} & гостиница, отель & \scriptsize — \\ \hline
+		12 & \ar{جُسُورٌ} & \ar{جِسْرٌ} & мост & \scriptsize перекрёсток: \ar{تَقَاطُعٌ} \\ \hline
+		13 & \ar{إِشَارَاتٌ} & \ar{إِشَارَةُ الْمُرُورِ} & светофор & \scriptsize досл. «сигнал движения» \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{2. Транспорт и поездки} (\ar{الْمُوَاصَلَاتُ وَالسَّفَرُ})} \\ \hline
+		14 & \ar{سَيَّارَاتٌ} & \ar{سَيَّارَةٌ} & автомобиль, машина & \scriptsize такси: \ar{سَيَّارَةُ أُجْرَةٍ} \\ \hline
+		15 & \ar{حَافِلَاتٌ} & \ar{حَافِلَةٌ} & автобус & \scriptsize также: \ar{بَاصٌ} \\ \hline
+		16 & \ar{قِطَارَاتٌ} & \ar{قِطَارٌ} & поезд & \scriptsize метро: \ar{مِتْرُو} \sep{} \ar{قِطَارُ الْأَنْفَاقِ} \\ \hline
+		17 & \ar{طَائِرَاتٌ} & \ar{طَائِرَةٌ} & самолёт & \scriptsize от \ar{طَارَ} (летать) \\ \hline
+		18 & \ar{سُفُنٌ} & \ar{سَفِينَةٌ} & корабль, судно & \scriptsize лодка: \ar{قَارِبٌ} (мн. \ar{قَوَارِبُ}) \\ \hline
+		19 & \ar{دَرَّاجَاتٌ} & \ar{دَرَّاجَةٌ} & велосипед & \scriptsize мотоцикл: \ar{دَرَّاجَةٌ نَارِيَّةٌ} \\ \hline
+		20 & \ar{مَحَطَّاتٌ} & \ar{مَحَطَّةٌ} & станция, остановка & \scriptsize имя места от \ar{ح ط ط} \\ \hline
+		21 & \ar{مَطَارَاتٌ} & \ar{مَطَارٌ} & аэропорт & \scriptsize имя места от \ar{ط ي ر} \\ \hline
+		22 & \ar{تَذَاكِرُ} & \ar{تَذْكِرَةٌ} & билет & \scriptsize от корня \ar{ذ ك ر} \\ \hline
+		23 & \ar{جَوَازَاتُ السَّفَرِ} & \ar{جَوَازُ السَّفَرِ} & загранпаспорт & \scriptsize досл. «разрешение на поездку» \\ \hline
+		24 & \ar{أَمْتِعَةٌ} & \ar{مَتَاعٌ} & багаж, вещи в дорогу & \scriptsize мн. ч. \ar{أَمْتِعَةٌ} — багаж \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{3. Глаголы движения и навигации} (\ar{أَفْعَالُ الْحَرَكَةِ وَالتَّنَقُّلِ})} \\ \hline
+		25 & \ar{ذَهَابٌ} & \vb{ذَهَبَ}{يَذْهَبُ} & идти, уходить & \scriptsize уход, отправление \\ \hline
+		26 & \ar{رُجُوعٌ} \sep{} \ar{عَوْدَةٌ} & \vb{رَجَعَ}{يَرْجِعُ} & возвращаться & \scriptsize возвращение \\ \hline
+		27 & \ar{وُصُولٌ} & \vb{وَصَلَ}{يَصِلُ} & прибывать, добираться & \scriptsize прибытие \\ \hline
+		28 & \ar{مُغَادَرَةٌ} & \vb{غَادَرَ}{يُغَادِرُ} & покидать, отправляться & \scriptsize отъезд, вылет \\ \hline
+		29 & \ar{سَفَرٌ} & \vb{سَافَرَ}{يُسَافِرُ} & путешествовать, ехать & \scriptsize путешествие, поездка \\ \hline
+		30 & \ar{رُكُوبٌ} & \vb{رَكِبَ}{يَرْكَبُ} & садиться (в транспорт), ехать верхом & \scriptsize посадка, езда \\ \hline
+		31 & \ar{نُزُولٌ} & \vb{نَزَلَ}{يَنْزِلُ} & спускаться, выходить (из транспорта) & \scriptsize спуск, выход \\ \hline
+		32 & \ar{قِيَادَةٌ} & \vb{قَادَ}{يَقُودُ} & водить (машину), управлять & \scriptsize вождение, руководство \\ \hline
+		33 & \ar{مَشْيٌ} & \vb{مَشَى}{يَمْشِي} & идти пешком, ходить & \scriptsize ходьба, прогулка \\ \hline
+		34 & \ar{جَرْيٌ} \sep{} \ar{رَكْضٌ} & \vb{جَرَى}{يَجْرِي} & бежать, течь & \scriptsize бег, течение \\ \hline
+		35 & \ar{عُبُورٌ} & \vb{عَبَرَ}{يَعْبُرُ} & переходить (дорогу), пересекать & \scriptsize переход, пересечение \\ \hline
+	\end{tabular}
+	
+\end{document}

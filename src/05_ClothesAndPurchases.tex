@@ -1,0 +1,87 @@
+\documentclass[a4paper,12pt,portrait]{article}
+
+\usepackage[portrait, top=0.35cm, bottom=0.35cm, left=0.7cm, right=0.7cm]{geometry}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+% Scale=1.17 дает ~14pt для арабского текста относительно 12pt
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
+
+\usepackage{array}
+
+\renewcommand{\arraystretch}{0.96}
+\setlength{\tabcolsep}{3.5pt}
+
+\newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
+\newcommand{\sep}{\textrussian{\,/\,}}
+\newcommand{\vb}[2]{\ar{#2} \sep{} \ar{#1}}
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\normalsize \textbf{Тема №5: Одежда и покупки} (\ar{الْمَلَابِسُ وَالتَّسَوُّقُ})}
+	\end{center}
+	
+	\vspace{-0.25cm}
+	
+	\noindent
+	\begin{tabular}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+			>{\centering\arraybackslash}m{4.1cm} | % 2. Мн. число / Масдар
+			>{\centering\arraybackslash}m{4.4cm} | % 3. Ед. число / Глагол
+			>{\raggedright\arraybackslash}m{4.8cm} | % 4. Перевод
+			>{\raggedright\arraybackslash}m{4.6cm}|} % 5. Примечание / Масдар
+		\hline
+		\textbf{№} & 
+		\textbf{Мн. ч. \sep{} Масдар} \newline \scriptsize (\ar{الْجَمْعُ \sep{} الْمَصْدَرُ}) & 
+		\textbf{Ед. ч. \sep{} Глагол} \newline \scriptsize (\ar{الْمُفْرَدُ \sep{} الْفِعْلُ}) & 
+		\textbf{Перевод} & 
+		\textbf{Примечание} \newline \scriptsize (или перевод масдара) \\
+		\hline
+		\hline
+		\multicolumn{5}{|c|}{\scriptsize \textbf{1. Предметы одежды и обуви} (\ar{الْمَلَابِسُ وَالْأَحْذِيَةُ})} \\ \hline
+		1 & \ar{مَلَابِسُ} & \ar{مَلْبَسٌ} \sep{} \ar{لِبَاسٌ} & одежда & \scriptsize чаще во мн. ч. (\ar{مَلَابِسُ}) \\ \hline
+		2 & \ar{أَثْوَابٌ} & \ar{ثَوْبٌ} & одежда, платье, рубаха & \scriptsize традиц. длинная рубаха \\ \hline
+		3 & \ar{قُمْصَانٌ} & \ar{قَمِيصٌ} & рубашка & \scriptsize — \\ \hline
+		4 & \ar{بَنَاطِيلُ} & \ar{بَنْطَلُونٌ} & брюки, штаны & \scriptsize также: \ar{سِرْوَالٌ} (мн. \ar{سَرَاوِيلُ}) \\ \hline
+		5 & \ar{مَعَاطِفُ} & \ar{مِعْطَفٌ} & пальто, куртка & \scriptsize также куртка: \ar{سُتْرَةٌ} \\ \hline
+		6 & \ar{فَسَاتِينُ} & \ar{فُسْتَانٌ} & платье (женское) & \scriptsize — \\ \hline
+		7 & \ar{تَنَانِيرُ} & \ar{تَنُّورَةٌ} & юбка & \scriptsize — \\ \hline
+		8 & \ar{حُجُبٌ} & \ar{حِجَابٌ} & платок, покрывало & \scriptsize также: \ar{خِمَارٌ} (мн. \ar{خُمُرٌ}) \\ \hline
+		9 & \ar{قُبَّعَاتٌ} & \ar{قُبَّعَةٌ} & шапка, шляпа & \scriptsize тюбетейка: \ar{قَلَنْسُوَةٌ} \\ \hline
+		10 & \ar{أَحْذِيَةٌ} & \ar{حِذَاءٌ} & обувь, ботинок & \scriptsize туфли, кроссовки \\ \hline
+		11 & \ar{جَوَارِبُ} & \ar{جَوْرَبٌ} & носок & \scriptsize мн. ч. — носки \\ \hline
+		12 & \ar{أَحْزِمَةٌ} & \ar{حِزَامٌ} & ремень, пояс & \scriptsize — \\ \hline
+		13 & \ar{حَقَائِبُ} & \ar{حَقِيبَةٌ} & сумка, портфель & \scriptsize чемодан: \ar{حَقِيبَةُ سَفَرٍ} \\ \hline
+		14 & \ar{جُيُوبٌ} & \ar{جَيْبٌ} & карман & \scriptsize пуговица: \ar{زِرٌّ} (мн. \ar{أَزْرَارٌ}) \\ \hline
+		\multicolumn{5}{|c|}{\scriptsize \textbf{2. Покупки, деньги и характеристики} (\ar{التَّسَوُّقُ وَالنُّقُودُ وَالصِّفَاتُ})} \\ \hline
+		15 & \ar{أَسْوَاقٌ} & \ar{سُوقٌ} & рынок, базар & \scriptsize чаще женского рода \\ \hline
+		16 & \ar{مَتَاجِرُ} & \ar{مَتْجَرٌ} & магазин & \scriptsize син. \ar{دُكَّانٌ} (мн. \ar{دَكَاكِينُ}) \\ \hline
+		17 & \ar{بَضَائِعُ} & \ar{بِضَاعَةٌ} & товар & \scriptsize син. \ar{سِلْعَةٌ} (мн. \ar{سِلَعٌ}) \\ \hline
+		18 & \ar{أَسْعَارٌ} & \ar{سِعْرٌ} & цена & \scriptsize син. \ar{ثَمَنٌ} (мн. \ar{أَثْمَانٌ}) \\ \hline
+		19 & \ar{نُقُودٌ} & \ar{نَقْدٌ} & наличные, деньги & \scriptsize син. \ar{فُلُوسٌ} (разг.), \ar{مَالٌ} \\ \hline
+		20 & \ar{مَقَاسَاتٌ} & \ar{مَقَاسٌ} & размер & \scriptsize от \ar{قَاسَ} (измерять) \\ \hline
+		21 & \ar{أَلْوَانٌ} & \ar{لَوْنٌ} & цвет & \scriptsize — \\ \hline
+		22 & \ar{أَقْمِشَةٌ} & \ar{قُمَاشٌ} & ткань, материя & \scriptsize хлопок: \ar{قُطْنٌ}, шерсть: \ar{صُوفٌ} \\ \hline
+		23 & \ar{جُدُدٌ} & \ar{جَدِيدٌ} & новый & \scriptsize ант. \ar{قَدِيمٌ} (старый) \\ \hline
+		24 & \ar{غَالُونَ} & \ar{غَالٍ} & дорогой & \scriptsize ант. \ar{رَخِيصٌ} (дешёвый) \\ \hline
+		\multicolumn{5}{|c|}{\scriptsize \textbf{3. Глаголы одежды и торговли} (\ar{أَفْعَالُ اللِّبَاسِ وَالتِّجَارَةِ})} \\ \hline
+		25 & \ar{لُبْسٌ} & \vb{لَبِسَ}{يَلْبَسُ} & надевать, носить & \scriptsize ношение одежды \\ \hline
+		26 & \ar{خَلْعٌ} & \vb{خَلَعَ}{يَخْلَعُ} & снимать (одежду, обувь) & \scriptsize снятие \\ \hline
+		27 & \ar{شِرَاءٌ} & \vb{اِشْتَرَى}{يَشْتَرِي} & покупать & \scriptsize покупка \\ \hline
+		28 & \ar{بَيْعٌ} & \vb{بَاعَ}{يَبِيعُ} & продавать & \scriptsize продажа \\ \hline
+		29 & \ar{دَفْعٌ} & \vb{دَفَعَ}{يَدْفَعُ} & платить, оплачивать & \scriptsize оплата, платёж \\ \hline
+		30 & \ar{اِخْتِيَارٌ} & \vb{اِخْتَارَ}{يَخْتَارُ} & выбирать & \scriptsize выбор \\ \hline
+		31 & \ar{قِيَاسٌ} & \vb{قَاسَ}{يَقِيسُ} & примерять, измерять & \scriptsize примерка, измерение \\ \hline
+		32 & \ar{تَسَوُّقٌ} & \vb{تَسَوَّقَ}{يَتَسَوَّقُ} & делать покупки, ходить по рынку & \scriptsize шопинг, закупки \\ \hline
+		33 & \ar{تَخْفِيضٌ} & \vb{خَفَّضَ}{يُخَفِّضُ} & снижать (цену), делать скидку & \scriptsize скидка, снижение \\ \hline
+		34 & \ar{تَبْدِيلٌ} & \vb{بَدَّلَ}{يُبَدِّلُ} & менять, обменивать & \scriptsize обмен, замена \\ \hline
+		35 & \ar{تَجْهِيزٌ} & \vb{جَهَّزَ}{يُجَهِّزُ} & подготавливать, снаряжать & \scriptsize подготовка \\ \hline
+	\end{tabular}
+	
+\end{document}
