@@ -1,0 +1,87 @@
+\documentclass[a4paper,12pt,portrait]{article}
+
+\usepackage[portrait, top=0.35cm, bottom=0.35cm, left=0.7cm, right=0.7cm]{geometry}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+% Scale=1.17 дает ~14pt для арабского текста относительно 12pt
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
+
+\usepackage{array}
+
+\renewcommand{\arraystretch}{0.96}
+\setlength{\tabcolsep}{3.5pt}
+
+\newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
+\newcommand{\sep}{\textrussian{\,/\,}}
+\newcommand{\vb}[2]{\ar{#2} \sep{} \ar{#1}}
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\normalsize \textbf{Тема №7: Время и погода} (\ar{الْوَقْتُ وَالطَّقْسُ})}
+	\end{center}
+	
+	\vspace{-0.25cm}
+	
+	\noindent
+	\begin{tabular}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+			>{\centering\arraybackslash}m{4.1cm} | % 2. Мн. число / Масдар
+			>{\centering\arraybackslash}m{4.4cm} | % 3. Ед. число / Глагол
+			>{\raggedright\arraybackslash}m{4.8cm} | % 4. Перевод
+			>{\raggedright\arraybackslash}m{4.6cm}|} % 5. Примечание / Масдар
+		\hline
+		\textbf{№} & 
+		\textbf{Мн. ч. \sep{} Масдар} \newline \scriptsize (\ar{الْجَمْعُ \sep{} الْمَصْدَرُ}) & 
+		\textbf{Ед. ч. \sep{} Глагол} \newline \scriptsize (\ar{الْمُفْرَدُ \sep{} الْفِعْلُ}) & 
+		\textbf{Перевод} & 
+		\textbf{Примечание} \newline \scriptsize (или перевод масдара) \\
+		\hline
+		\hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{1. Единицы времени и части суток} (\ar{وَحَدَاتُ الْوَقْتِ وَأَجْزَاءُ الْيَوْمِ})} \\ \hline
+		1 & \ar{أَوْقَاتٌ} & \ar{وَقْتٌ} & время & \scriptsize син. \ar{زَمَنٌ} (мн. \ar{أَزْمَانٌ}) \\ \hline
+		2 & \ar{ثَوَانٍ} & \ar{ثَانِيَةٌ} & секунда & \scriptsize также: «вторая» \\ \hline
+		3 & \ar{دَقَائِقُ} & \ar{دَقِيقَةٌ} & минута & \scriptsize — \\ \hline
+		4 & \ar{سَاعَاتٌ} & \ar{سَاعَةٌ} & час (также: часы) & \scriptsize полчаса: \ar{نِصْفُ سَاعَةٍ} \\ \hline
+		5 & \ar{أَيَّامٌ} & \ar{يَوْمٌ} & день & \scriptsize сегодня: \ar{الْيَوْمَ} \\ \hline
+		6 & \ar{أَسَابِيعُ} & \ar{أُسْبُوعٌ} & неделя & \scriptsize от \ar{سَبْعَةٌ} (семь) \\ \hline
+		7 & \ar{أَشْهُرٌ} \sep{} \ar{شُهُورٌ} & \ar{شَهْرٌ} & месяц & \scriptsize — \\ \hline
+		8 & \ar{سَنَوَاتٌ} \sep{} \ar{سِنُونَ} & \ar{سَنَةٌ} & год & \scriptsize син. \ar{عَامٌ} (мн. \ar{أَعْوَامٌ}) \\ \hline
+		9 & — & \ar{صَبَاحٌ} \sep{} \ar{مَسَاءٌ} & утро / вечер & \scriptsize утром: \ar{صَبَاحًا}, вечером: \ar{مَسَاءً} \\ \hline
+		10 & \ar{لَيَالٍ} & \ar{لَيْلَةٌ} & ночь & \scriptsize собир. \ar{لَيْلٌ} (ант. \ar{نَهَارٌ} — день) \\ \hline
+		11 & — & \ar{أَمْسِ} \sep{} \ar{غَدًا} & вчера / завтра & \scriptsize послезавтра: \ar{بَعْدَ غَدٍ} \\ \hline
+		12 & — & \ar{الْآنَ} & сейчас, теперь & \scriptsize недавно: \ar{مُنْذُ قَلِيلٍ} \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{2. Погода, сезоны и природные явления} (\ar{الطَّقْسُ وَالْفُصُولُ وَالظَّوَاهِرُ})} \\ \hline
+		13 & \ar{طُقُوسٌ} & \ar{طَقْسٌ} & погода & \scriptsize климат: \ar{مُنَاخٌ} \\ \hline
+		14 & \ar{فُصُولٌ} & \ar{فَصْلٌ} & сезон, время года & \scriptsize также: класс, глава книги \\ \hline
+		15 & — & \ar{رَبِيعٌ} \sep{} \ar{خَرِيفٌ} & весна / осень & \scriptsize с артиклем: \ar{الرَّبِيعُ} \sep{} \ar{الْخَرِيفُ} \\ \hline
+		16 & — & \ar{صَيْفٌ} \sep{} \ar{شِتَاءٌ} & лето / зима & \scriptsize с артиклем: \ar{الصَّيْفُ} \sep{} \ar{الشِّتَاءُ} \\ \hline
+		17 & \ar{شُمُوسٌ} & \ar{شَمْسٌ} & солнце & \scriptsize женского рода \\ \hline
+		18 & \ar{أَقْمَارٌ} & \ar{قَمَرٌ} & луна, месяц & \scriptsize мужского рода \\ \hline
+		19 & \ar{سَمَاوَاتٌ} & \ar{سَمَاءٌ} & небо & \scriptsize чаще женского рода \\ \hline
+		20 & \ar{أَمْطَارٌ} & \ar{مَطَرٌ} & дождь & \scriptsize — \\ \hline
+		21 & \ar{ثُلُوجٌ} & \ar{ثَلْجٌ} & снег, лёд & \scriptsize — \\ \hline
+		22 & \ar{رِيَاحٌ} & \ar{رِيحٌ} & ветер & \scriptsize чаще женского рода \\ \hline
+		23 & \ar{سُحُبٌ} & \ar{سَحَابَةٌ} & облако, туча & \scriptsize собир. \ar{سَحَابٌ} \\ \hline
+		24 & — & \ar{حَارٌّ} \sep{} \ar{بَارِدٌ} & жаркий / холодный & \scriptsize жара: \ar{حَرٌّ}, холод: \ar{بَرْدٌ} \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{3. Глаголы времени и природы} (\ar{أَفْعَالُ الْوَقْتِ وَالطَّبِيعَةِ})} \\ \hline
+		25 & \ar{اِنْتِظَارٌ} & \vb{اِنْتَظَرَ}{يَنْتَظِرُ} & ждать, ожидать & \scriptsize ожидание \\ \hline
+		26 & \ar{تَأَخُّرٌ} & \vb{تَأَخَّرَ}{يَتَأَخَّرُ} & опаздывать, задерживаться & \scriptsize опоздание, задержка \\ \hline
+		27 & \ar{بِدَايَةٌ} \sep{} \ar{بَدْءٌ} & \vb{بَدَأَ}{يَبْدَأُ} & начинать, начинаться & \scriptsize начало \\ \hline
+		28 & \ar{اِنْتِهَاءٌ} & \vb{اِنْتَهَى}{يَنْتَهِي} & заканчиваться, завершаться & \scriptsize окончание, завершение \\ \hline
+		29 & \ar{اِسْتِمْرَارٌ} & \vb{اِسْتَمَرَّ}{يَسْتَمِرُّ} & продолжаться, длиться & \scriptsize продолжение \\ \hline
+		30 & \ar{مُرُورٌ} & \vb{مَرَّ}{يَمُرُّ} & проходить (о времени), миновать & \scriptsize прохождение \\ \hline
+		31 & \ar{قَضَاءٌ} & \vb{قَضَى}{يَقْضِي} & проводить (время), решать & \scriptsize проведение времени \\ \hline
+		32 & \ar{شُرُوقٌ} \sep{} \ar{إِشْرَاقٌ} & \vb{أَشْرَقَ}{يُشْرِقُ} & восходить (о солнце) & \scriptsize восход солнца \\ \hline
+		33 & \ar{غُرُوبٌ} & \vb{غَرَبَ}{يَغْرُبُ} & заходить, садиться (о солнце) & \scriptsize закат солнца \\ \hline
+		34 & \ar{هَبُوبٌ} & \vb{هَبَّ}{يَهُبُّ} & дуть (о ветре) & \scriptsize дуновение ветра \\ \hline
+		35 & \ar{نُزُولٌ} & \vb{نَزَلَ}{يَنْزِلُ} & выпадать (о дожде/снеге), спускаться & \scriptsize выпадение осадков \\ \hline
+	\end{tabular}
+	
+\end{document}

@@ -1,0 +1,34 @@
+\documentclass[a4paper,12pt,portrait]{article}
+\usepackage{standalone}
+\input{src/preamble}
+
+\pagestyle{plain}
+
+\begin{document}
+	
+	\begin{titlepage}
+		\pagenumbering{alph} % В панели PDF титульный лист будет отмечен как "a"
+		\centering
+		\vspace*{\fill} % Заполняет пустое пространство сверху
+		{\LARGE \textbf{Арабско-Русский Интенсив}} \\[0.5cm]
+		{\large \ar{الْمُكَثَّفُ الْعَرَبِيُّ الرُّوسِيُّ}}		
+		\vspace*{\fill} % Заполняет пустое пространство снизу
+	\end{titlepage}
+	
+	% Содержание автоматически начнётся со следующей страницы
+	\pagenumbering{roman}
+	\renewcommand{\contentsname}{Содержание}
+	\phantomsection
+	\pdfbookmark[1]{Содержание}{toc}
+	\tableofcontents
+	\newpage
+	
+	\pagenumbering{arabic}
+	\setcounter{page}{1}
+	
+	\input{src/01_Kitchen}
+	\newpage
+	\input{src/02_FoodAndDrinks}
+	\newpage
+	
+\end{document}

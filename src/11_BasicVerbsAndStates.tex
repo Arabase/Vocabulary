@@ -1,0 +1,87 @@
+\documentclass[a4paper,12pt,portrait]{article}
+
+\usepackage[portrait, top=0.35cm, bottom=0.35cm, left=0.7cm, right=0.7cm]{geometry}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+% Scale=1.17 дает ~14pt для арабского текста относительно 12pt
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
+
+\usepackage{array}
+
+\renewcommand{\arraystretch}{0.96}
+\setlength{\tabcolsep}{3.5pt}
+
+\newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
+\newcommand{\sep}{\textrussian{\,/\,}}
+\newcommand{\vb}[2]{\ar{#2} \sep{} \ar{#1}}
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\normalsize \textbf{Тема №11: Базовые глаголы и состояния} (\ar{الْأَفْعَالُ الْأَسَاسِيَّةُ وَالْحَالَاتُ})}
+	\end{center}
+	
+	\vspace{-0.25cm}
+	
+	\noindent
+	\begin{tabular}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+			>{\centering\arraybackslash}m{3.8cm} | % 2. Масдар
+			>{\centering\arraybackslash}m{4.7cm} | % 3. Прошедшее / Настоящее
+			>{\raggedright\arraybackslash}m{4.9cm} | % 4. Перевод глагола
+			>{\raggedright\arraybackslash}m{4.5cm}|} % 5. Перевод масдара / Прим.
+		\hline
+		\textbf{№} & 
+		\textbf{Масдар} \newline \scriptsize (\ar{الْمَصْدَرُ}) & 
+		\textbf{Прош. \sep{} Наст. время} \newline \scriptsize (\ar{الْمَاضِي \sep{} الْمُضَارِعُ}) & 
+		\textbf{Перевод глагола} & 
+		\textbf{Перевод масдара} \newline \scriptsize (и примечания) \\
+		\hline
+		\hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{1. Мышление, восприятие и желания} (\ar{التَّفْكِيرُ وَالْإِدْرَاكُ وَالرَّغَبَاتُ})} \\ \hline
+		1 & \ar{عِلْمٌ} \sep{} \ar{مَعْرِفَةٌ} & \vb{عَلِمَ}{يَعْلَمُ} & знать, ведать & \scriptsize знание (также: \ar{عَرَفَ} — узнавать) \\ \hline
+		2 & \ar{تَفْكِيرٌ} & \vb{فَكَّرَ}{يُفَكِّرُ} & думать, размышлять & \scriptsize мышление, раздумье \\ \hline
+		3 & \ar{ظَنٌّ} & \vb{ظَنَّ}{يَظُنُّ} & полагать, считать & \scriptsize предположение, мнение \\ \hline
+		4 & \ar{تَذَكُّرٌ} & \vb{تَذَكَّرَ}{يَتَذَكَّرُ} & вспоминать, помнить & \scriptsize воспоминание (помин.: \ar{ذِكْرٌ}) \\ \hline
+		5 & \ar{نِسْيَانٌ} & \vb{نَسِيَ}{يَنْسَى} & забывать & \scriptsize забывчивость, забвение \\ \hline
+		6 & \ar{رُؤْيَةٌ} & \vb{رَأَى}{يَرَى} & видеть, смотреть & \scriptsize видение, взгляд \\ \hline
+		7 & \ar{نَظَرٌ} & \vb{نَظَرَ}{يَنْظُرُ} & смотреть, глядеть (на) & \scriptsize взгляд, взор (с предл. \ar{إِلَى}) \\ \hline
+		8 & \ar{سَمْعٌ} \sep{} \ar{سَمَاعٌ} & \vb{سَمِعَ}{يَسْمَعُ} & слышать, слушать & \scriptsize слух, слушание \\ \hline
+		9 & \ar{إِرَادَةٌ} & \vb{أَرَادَ}{يُرِيدُ} & хотеть, желать & \scriptsize воля, желание \\ \hline
+		10 & \ar{اِسْتِطَاعَةٌ} & \vb{اِسْتَطَاعَ}{يَسْتَطِيعُ} & мочь, быть в состоянии & \scriptsize способность, возможность \\ \hline
+		11 & \ar{حَاجَةٌ} \sep{} \ar{اِحْتِيَاجٌ} & \vb{اِحْتَاجَ}{يَحْتَاجُ} & нуждаться (в чём-л.) & \scriptsize нужда, потребность (с \ar{إِلَى}) \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{2. Речь и общение} (\ar{الْكَلَامُ وَالتَّوَاصُلُ})} \\ \hline
+		12 & \ar{قَوْلٌ} & \vb{قَالَ}{يَقُولُ} & говорить, сказать & \scriptsize высказывание, речь \\ \hline
+		13 & \ar{تَكَلُّمٌ} \sep{} \ar{كَلَامٌ} & \vb{تَكَلَّمَ}{يَتَكَلَّمُ} & разговаривать, говорить & \scriptsize речь, разговор \\ \hline
+		14 & \ar{تَحَدُّثٌ} \sep{} \ar{حَدِيثٌ} & \vb{تَحَدَّثَ}{يَتَحَدَّثُ} & беседовать, рассказывать & \scriptsize беседа, рассказ \\ \hline
+		15 & \ar{طَلَبٌ} & \vb{طَلَبَ}{يَطْلُبُ} & просить, требовать & \scriptsize просьба, требование, заказ \\ \hline
+		16 & \ar{أَمْرٌ} & \vb{أَمَرَ}{يَأْمُرُ} & приказывать, велеть & \scriptsize приказ, дело \\ \hline
+		17 & \ar{نَهْيٌ} & \vb{نَهَى}{يَنْهَى} & запрещать, удерживать & \scriptsize запрет \\ \hline
+		18 & \ar{شَرْحٌ} & \vb{شَرَحَ}{يَشْرَحُ} & объяснять, разъяснять & \scriptsize объяснение, комментарий \\ \hline
+		19 & \ar{مُوَافَقَةٌ} & \vb{وَافَقَ}{يُوَافِقُ} & соглашаться (с кем-л.) & \scriptsize согласие, одобрение (с \ar{عَلَى}) \\ \hline
+		20 & \ar{رَفْضٌ} & \vb{رَفَضَ}{يَرْفُضُ} & отказываться, отвергать & \scriptsize отказ \\ \hline
+		21 & \ar{وَعْدٌ} & \vb{وَعَدَ}{يَعِدُ} & обещать & \scriptsize обещание \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{3. Базовые действия и состояния} (\ar{الْأَفْعَالُ الْعَامَّةُ وَالْحَالَاتُ})} \\ \hline
+		22 & \ar{فِعْلٌ} & \vb{فَعَلَ}{يَفْعَلُ} & делать, совершать & \scriptsize действие, глагол \\ \hline
+		23 & \ar{أَخْذٌ} & \vb{أَخَذَ}{يَأْخُذُ} & брать, взять & \scriptsize взятие, получение \\ \hline
+		24 & \ar{إِعْطَاءٌ} & \vb{أَعْطَى}{يُعْطِي} & давать, дарить & \scriptsize дарение, подача \\ \hline
+		25 & \ar{وُجُودٌ} & \vb{وَجَدَ}{يَجِدُ} & находить & \scriptsize нахождение, существование \\ \hline
+		26 & \ar{بَحْثٌ} & \vb{بَحَثَ}{يَبْحَثُ} & искать, исследовать & \scriptsize поиск, исследование (с \ar{عَنْ}) \\ \hline
+		27 & \ar{حُصُولٌ} & \vb{حَصَلَ}{يَحْصُلُ} & получать, происходить & \scriptsize получение (с предл. \ar{عَلَى}) \\ \hline
+		28 & \ar{وَضْعٌ} & \vb{وَضَعَ}{يَضَعُ} & класть, ставить & \scriptsize помещение, положение \\ \hline
+		29 & \ar{حَمْلٌ} & \vb{حَمَلَ}{يَحْمِلُ} & нести, носить & \scriptsize ношение, груз \\ \hline
+		30 & \ar{إِرْسَالٌ} & \vb{أَرْسَلَ}{يُرْسِلُ} & отправлять, посылать & \scriptsize отправка, посылка \\ \hline
+		31 & \ar{اِسْتِقْبَالٌ} & \vb{اِسْتَقْبَلَ}{يَسْتَقْبِلُ} & встречать, принимать & \scriptsize встреча, приём \\ \hline
+		32 & \ar{تَغْيِيرٌ} & \vb{غَيَّرَ}{يُغَيِّرُ} & менять, изменять & \scriptsize изменение, смена \\ \hline
+		33 & \ar{فَرَحٌ} & \vb{فَرِحَ}{يَفْرَحُ} & радоваться & \scriptsize радость \\ \hline
+		34 & \ar{حُزْنٌ} & \vb{حَزِنَ}{يَحْزَنُ} & грустить, печалиться & \scriptsize грусть, печаль \\ \hline
+		35 & \ar{خَوْفٌ} & \vb{خَافَ}{يَخَافُ} & бояться, опасаться & \scriptsize страх, боязнь (с предл. \ar{مِنْ}) \\ \hline
+	\end{tabular}
+	
+\end{document}

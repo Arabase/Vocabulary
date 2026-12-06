@@ -1,0 +1,88 @@
+\documentclass[a4paper,12pt,portrait]{article}
+
+\usepackage[portrait, top=0.35cm, bottom=0.35cm, left=0.7cm, right=0.7cm]{geometry}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+% Scale=1.17 дает ~14pt для арабского текста относительно 12pt
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
+
+\usepackage{array}
+\usepackage{longtable}
+
+\renewcommand{\arraystretch}{0.96}
+\setlength{\tabcolsep}{3.5pt}
+
+\newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
+\newcommand{\sep}{\textrussian{\,/\,}}
+\newcommand{\vb}[2]{\ar{#2} \sep{} \ar{#1}}
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\normalsize \textbf{Тема №10: Духовная жизнь и этикет} (\ar{الدِّينُ وَالْآدَابُ})}
+	\end{center}
+	
+	\vspace{-0.25cm}
+	
+	\noindent
+	\begin{longtable}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+			>{\centering\arraybackslash}m{4.1cm} | % 2. Мн. число / Масдар
+			>{\centering\arraybackslash}m{4.4cm} | % 3. Ед. число / Глагол
+			>{\raggedright\arraybackslash}m{4.8cm} | % 4. Перевод
+			>{\raggedright\arraybackslash}m{4.6cm}|} % 5. Примечание / Масдар
+		\hline
+		\textbf{№} & 
+		\textbf{Мн. ч. \sep{} Масдар} \newline \scriptsize (\ar{الْجَمْعُ \sep{} الْمَصْدَرُ}) & 
+		\textbf{Ед. ч. \sep{} Глагол} \newline \scriptsize (\ar{الْمُفْرَدُ \sep{} الْفِعْلُ}) & 
+		\textbf{Перевод} & 
+		\textbf{Примечание} \newline \scriptsize (или перевод масдара) \\
+		\hline
+		\hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{1. Основы веры и поклонение} (\ar{أُسُسُ الدِّينِ وَالْعِبَادَاتُ})} \\ \hline
+		1 & \ar{أَدْيَانٌ} & \ar{دِينٌ} & религия, вера, воздаяние & \scriptsize ислам: \ar{الْإِسْلَامُ} \\ \hline
+		2 & — & \ar{إِيمَانٌ} & вера, убеждённость & \scriptsize верующий: \ar{مُؤْمِنٌ} (мн. \ar{مُؤْمِنُونَ}) \\ \hline
+		3 & \ar{صَلَوَاتٌ} & \ar{صَلَاةٌ} & молитва (намаз) & \scriptsize омовение: \ar{وُضُوءٌ} \\ \hline
+		4 & — & \ar{أَذَانٌ} & призыв на молитву (азан) & \scriptsize муэдзин: \ar{مُؤَذِّنٌ} \\ \hline
+		5 & \ar{أَئِمَّةٌ} & \ar{إِمَامٌ} & имам, предводитель & \scriptsize минбар (кафедра): \ar{مِنْبَرٌ} \\ \hline
+		6 & \ar{أَدْعِيَةٌ} & \ar{دُعَاءٌ} & мольба, обращение к Богу & \scriptsize поминание: \ar{ذِكْرٌ} (мн. \ar{أَذْكَارٌ}) \\ \hline
+		7 & — & \ar{صَوْمٌ} \sep{} \ar{صِيَامٌ} & пост & \scriptsize разговение: \ar{إِفْطَارٌ} \\ \hline
+		8 & \ar{زَكَوَاتٌ} & \ar{زَكَاةٌ} & обязательная милостыня & \scriptsize добровольная: \ar{صَدَقَةٌ} \\ \hline
+		9 & — & \ar{حَجٌّ} & паломничество (хадж) & \scriptsize малый хадж: \ar{عُمْرَةٌ} \\ \hline
+		10 & \ar{آيَاتٌ} & \ar{آيَةٌ} & аят, знамение & \scriptsize глава Корана: \ar{سُورَةٌ} (мн. \ar{سُوَرٌ}) \\ \hline
+		11 & \ar{أَحَادِيثُ} & \ar{حَدِيثٌ} & хадис, предание, рассказ & \scriptsize сунна: \ar{سُنَّةٌ} (мн. \ar{سُنَنٌ}) \\ \hline
+		12 & \ar{مَلَائِكَةٌ} & \ar{مَلَكٌ} & ангел & \scriptsize пророк: \ar{نَبِيٌّ} (мн. \ar{أَنْبِيَاءُ}) \\ \hline
+		13 & \ar{حَسَنَاتٌ} & \ar{حَسَنَةٌ} & благое дело & \scriptsize дурное дело: \ar{سَيِّئَةٌ} (мн. \ar{سَيِّئَاتٌ}) \\ \hline
+		14 & \ar{ذُنُوبٌ} & \ar{ذَنْبٌ} & грех, проступок & \scriptsize награда: \ar{أَجْرٌ} \sep{} \ar{ثَوَابٌ} \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{2. Этикет и нравственные качества} (\ar{الْآدَابُ وَالْأَخْلَاقُ})} \\ \hline
+		15 & \ar{أَخْلَاقٌ} & \ar{خُلُقٌ} & нрав, характер & \scriptsize благонравие: \ar{حُسْنُ الْخُلُقِ} \\ \hline
+		16 & \ar{آدَابٌ} & \ar{أَدَبٌ} & этикет, воспитанность & \scriptsize также: литература \\ \hline
+		17 & — & \ar{سَلَامٌ} & мир, приветствие & \scriptsize приветствие: \ar{تَحِيَّةٌ} (мн. \ar{تَحِيَّاتٌ}) \\ \hline
+		18 & — & \ar{صِدْقٌ} & правдивость, искренность & \scriptsize ант. \ar{كَذِبٌ} (ложь) \\ \hline
+		19 & \ar{أَمَانَاتٌ} & \ar{أَمَانَةٌ} & верность, надёжность & \scriptsize честный, надёжный: \ar{أَمِينٌ} \\ \hline
+		20 & — & \ar{صَبْرٌ} & терпение, стойкость & \scriptsize терпеливый: \ar{صَابِرٌ} \sep{} \ar{صَبُورٌ} \\ \hline
+		21 & — & \ar{شُكْرٌ} & благодарность & \scriptsize благодарный: \ar{شَاكِرٌ} \sep{} \ar{شَكُورٌ} \\ \hline
+		22 & — & \ar{رَحْمَةٌ} & милосердие, милость & \scriptsize милосердный: \ar{رَحِيمٌ} \\ \hline
+		23 & — & \ar{تَوَاضُعٌ} & скромность, смирение & \scriptsize ант. \ar{كِبْرٌ} (гордыня) \\ \hline
+		24 & — & \ar{كَرَمٌ} & щедрость, благородство & \scriptsize щедрый: \ar{كَرِيمٌ} (мн. \ar{كِرَامٌ}) \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{3. Духовные и этикетные глаголы} (\ar{أَفْعَالُ الْعِبَادَةِ وَالْآدَابِ})} \\ \hline
+		25 & \ar{عِبَادَةٌ} & \vb{عَبَدَ}{يَعْبُدُ} & поклоняться, служить & \scriptsize поклонение \\ \hline
+		26 & \ar{إِيمَانٌ} & \vb{آمَنَ}{يُؤْمِنُ} & верить, уверовать & \scriptsize вера (IV порода от \ar{أ م ن}) \\ \hline
+		27 & \ar{تَقْوَى} & \vb{اِتَّقَى}{يَتَّقِي} & бояться Бога, остерегаться & \scriptsize богобоязненность \\ \hline
+		28 & \ar{صَلَاةٌ} & \vb{صَلَّى}{يُصَلِّي} & молиться, совершать намаз & \scriptsize молитва \\ \hline
+		29 & \ar{دُعَاءٌ} & \vb{دَعَا}{يَدْعُو} & взывать, молить, звать & \scriptsize мольба, призыв \\ \hline
+		30 & \ar{تَوْبَةٌ} & \vb{تَابَ}{يَتُوبُ} & каяться, возвращаться к Богу & \scriptsize покаяние \\ \hline
+		31 & \ar{اِسْتِغْفَارٌ} & \vb{اِسْتَغْفَرَ}{يَسْتَغْفِرُ} & просить прощения & \scriptsize просьба о прощении (X порода) \\ \hline
+		32 & \ar{مَغْفِرَةٌ} & \vb{غَفَرَ}{يَغْفِرُ} & прощать (о Боге) & \scriptsize прощение \\ \hline
+		33 & \ar{تَسْلِيمٌ} & \vb{سَلَّمَ}{يُسَلِّمُ} & приветствовать, вручать & \scriptsize приветствие, сдача \\ \hline
+		34 & \ar{شُكْرٌ} & \vb{شَكَرَ}{يَشْكُرُ} & благодарить & \scriptsize благодарность \\ \hline
+		35 & \ar{عَفْوٌ} & \vb{عَفَا}{يَعْفُو} & прощать, извинять (людей) & \scriptsize прощение, великодушие \\ \hline
+	\end{longtable}
+	
+\end{document}
