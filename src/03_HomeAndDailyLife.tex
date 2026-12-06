@@ -1,0 +1,87 @@
+\documentclass[a4paper,12pt,portrait]{article}
+
+\usepackage[portrait, top=0.35cm, bottom=0.35cm, left=0.7cm, right=0.7cm]{geometry}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+% Scale=1.17 дает ~14pt для арабского текста относительно 12pt
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
+
+\usepackage{array}
+
+\renewcommand{\arraystretch}{0.98}
+\setlength{\tabcolsep}{3.5pt}
+
+\newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
+\newcommand{\sep}{\textrussian{\,/\,}}
+\newcommand{\vb}[2]{\ar{#2} \sep{} \ar{#1}}
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\normalsize \textbf{Тема №3: Дом и быт} (\ar{الْبَيْتُ وَالْمَعِيشَةُ})}
+	\end{center}
+	
+	\vspace{-0.25cm}
+	
+	\noindent
+	\begin{tabular}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+			>{\centering\arraybackslash}m{4.1cm} | % 2. Мн. число / Масдар
+			>{\centering\arraybackslash}m{4.4cm} | % 3. Ед. число / Глагол
+			>{\raggedright\arraybackslash}m{4.8cm} | % 4. Перевод
+			>{\raggedright\arraybackslash}m{4.6cm}|} % 5. Примечание / Масдар
+		\hline
+		\textbf{№} & 
+		\textbf{Мн. ч. \sep{} Масдар} \newline \scriptsize (\ar{الْجَمْعُ \sep{} الْمَصْدَرُ}) & 
+		\textbf{Ед. ч. \sep{} Глагол} \newline \scriptsize (\ar{الْمُفْرَدُ \sep{} الْفِعْلُ}) & 
+		\textbf{Перевод} & 
+		\textbf{Примечание} \newline \scriptsize (или перевод масдара) \\
+		\hline
+		\hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{1. Комнаты и части дома} (\ar{الْغُرَفُ وَأَجْزَاءُ الْبَيْتِ})} \\ \hline
+		1 & \ar{بُيُوتٌ} & \ar{بَيْتٌ} & дом & \scriptsize также: \ar{مَنْزِلٌ} (жилище) \\ \hline
+		2 & \ar{شُقَقٌ} & \ar{شَقَّةٌ} & квартира & \scriptsize от корня \ar{ش ق ق} (отделять) \\ \hline
+		3 & \ar{غُرَفٌ} & \ar{غُرْفَةٌ} & комната & \scriptsize также: \ar{حُجْرَةٌ} \\ \hline
+		4 & \ar{غُرَفُ النَّوْمِ} & \ar{غُرْفَةُ النَّوْمِ} & спальня & \scriptsize досл. «комната сна» \\ \hline
+		5 & \ar{حَمَّامَاتٌ} & \ar{حَمَّامٌ} & ванная, туалет & \scriptsize от \ar{ح م م} (горячая вода) \\ \hline
+		6 & \ar{أَبْوَابٌ} & \ar{بَابٌ} & дверь, ворота & \scriptsize — \\ \hline
+		7 & \ar{نَوَافِذُ} & \ar{نَافِذَةٌ} & окно & \scriptsize син. \ar{شُبَّاكٌ} (мн. \ar{شَبَابِيكُ}) \\ \hline
+		8 & \ar{جُدْرَانٌ} & \ar{جِدَارٌ} & стена & \scriptsize син. \ar{حَائِطٌ} \\ \hline
+		9 & \ar{أَسْقُفٌ} & \ar{سَقْفٌ} & потолок, крыша & \scriptsize — \\ \hline
+		10 & \ar{أَرْضِيَّاتٌ} & \ar{أَرْضِيَّةٌ} & пол & \scriptsize от \ar{أَرْضٌ} (земля) \\ \hline
+		11 & \ar{سَلَالِمُ} & \ar{سُلَّمٌ} & лестница & \scriptsize — \\ \hline
+		12 & \ar{مَفَاتِيحُ} & \ar{مِفْتَاحٌ} & ключ & \scriptsize имя орудия от \ar{ف ت ح} \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{2. Мебель и домашние вещи} (\ar{الْأَثَاثُ وَالْأَدَوَاتُ الْمَنْزِلِيَّةُ})} \\ \hline
+		13 & \ar{أَسِرَّةٌ} & \ar{سَرِيرٌ} & кровать & \scriptsize — \\ \hline
+		14 & \ar{وَسَائِدُ} & \ar{وِسَادَةٌ} & подушка & \scriptsize син. \ar{مِخَدَّةٌ} \\ \hline
+		15 & \ar{بَطَّانِيَّاتٌ} & \ar{بَطَّانِيَّةٌ} & одеяло & \scriptsize также: \ar{لِحَافٌ} \\ \hline
+		16 & \ar{أَرَائِكُ} & \ar{أَرِيكَةٌ} & диван & \scriptsize в разг. чаще: \ar{كَنَبَةٌ} \\ \hline
+		17 & \ar{سَجَّادٌ} & \ar{سَجَّادَةٌ} & ковёр & \scriptsize \ar{سَجَّادٌ} — собир. (ковры) \\ \hline
+		18 & \ar{سَتَائِرُ} & \ar{سِتَارَةٌ} & штора, занавеска & \scriptsize — \\ \hline
+		19 & \ar{مَرَايَا} & \ar{مِرْآةٌ} & зеркало & \scriptsize имя орудия от \ar{ر أ ي} \\ \hline
+		20 & \ar{مَصَابِيحُ} & \ar{مِصْبَاحٌ} & лампа, светильник & \scriptsize — \\ \hline
+		21 & \ar{غَسَّالَاتٌ} & \ar{غَسَّالَةٌ} & стиральная машина & \scriptsize от \ar{غ س ل} (мыть, стирать) \\ \hline
+		22 & \ar{مَكَانِسُ} & \ar{مِكْنَسَةٌ} & веник, пылесос & \scriptsize пылесос: \ar{مِكْنَسَةٌ كَهْرَبَائِيَّةٌ} \\ \hline
+		23 & \ar{مَكَاوٍ} & \ar{مِكْوَاةٌ} & утюг & \scriptsize имя орудия от \ar{ك و ي} \\ \hline
+		24 & \ar{سَاعَاتٌ} & \ar{سَاعَةٌ} & часы (также: час) & \scriptsize настенные: \ar{سَاعَةُ حَائِطٍ} \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{3. Бытовые глаголы} (\ar{الْأَفْعَالُ الْمَنْزِلِيَّةُ})} \\ \hline
+		25 & \ar{سَكَنٌ} & \vb{سَكَنَ}{يَسْكُنُ} & жить, проживать & \scriptsize проживание, жильё \\ \hline
+		26 & \ar{نَوْمٌ} & \vb{نَامَ}{يَنَامُ} & спать & \scriptsize сон \\ \hline
+		27 & \ar{اِسْتِيقَاظٌ} & \vb{اِسْتَيْقَظَ}{يَسْتَيْقِظُ} & просыпаться & \scriptsize пробуждение \\ \hline
+		28 & \ar{فَتْحٌ} & \vb{فَتَحَ}{يَفْتَحُ} & открывать & \scriptsize открытие \\ \hline
+		29 & \ar{إِغْلَاقٌ} & \vb{أَغْلَقَ}{يُغْلِقُ} & закрывать & \scriptsize закрытие \\ \hline
+		30 & \ar{جُلُوسٌ} & \vb{جَلَسَ}{يَجْلِسُ} & сидеть, садиться & \scriptsize сидение \\ \hline
+		31 & \ar{وُقُوفٌ} & \vb{وَقَفَ}{يَقِفُ} & стоять, вставать & \scriptsize стояние, остановка \\ \hline
+		32 & \ar{تَرْتِيبٌ} & \vb{رَتَّبَ}{يُرَتِّبُ} & прибирать, наводить порядок & \scriptsize уборка, упорядочивание \\ \hline
+		33 & \ar{كَنْسٌ} & \vb{كَنَسَ}{يَكْنُسُ} & подметать, пылесосить & \scriptsize подметание \\ \hline
+		34 & \ar{كَيٌّ} & \vb{كَوَى}{يَكْوِي} & гладить (одежду) & \scriptsize глажка \\ \hline
+		35 & \ar{اِسْتِرَاحَةٌ} & \vb{اِسْتَرَاحَ}{يَسْتَرِيحُ} & отдыхать & \scriptsize отдых, перерыв \\ \hline
+	\end{tabular}
+	
+\end{document}

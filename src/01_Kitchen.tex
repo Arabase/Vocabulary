@@ -1,0 +1,80 @@
+\documentclass[a4paper,12pt,portrait]{article}
+
+\usepackage[portrait, top=0.5cm, bottom=0.5cm, left=0.8cm, right=0.8cm]{geometry}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
+
+\usepackage{array}
+
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+
+\newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
+\newcommand{\sep}{\textrussian{\,/\,}}
+% Макрос для глаголов: сначала Настоящее (слева), затем Прошедшее (справа)
+\newcommand{\vb}[2]{\ar{#2} \sep{} \ar{#1}}
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\normalsize \textbf{Тема №1: Кухня} (\ar{الْمَطْبَخُ})}
+	\end{center}
+	
+	\vspace{-0.2cm}
+	
+	\noindent
+	\begin{tabular}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+			>{\centering\arraybackslash}m{4.1cm} | % 2. Мн. число / Масдар
+			>{\centering\arraybackslash}m{4.1cm} | % 3. Ед. число / Глагол
+			>{\raggedright\arraybackslash}m{4.9cm} | % 4. Перевод
+			>{\raggedright\arraybackslash}m{4.6cm}|} % 5. Примечание / Масдар
+		\hline
+		\textbf{№} & 
+		\textbf{Мн. ч. \sep{} Масдар} \newline \scriptsize (\ar{الْجَمْعُ \sep{} الْمَصْدَرُ}) & 
+		\textbf{Ед. ч. \sep{} Глагол} \newline \scriptsize (\ar{الْمُفْرَدُ \sep{} الْفِعْلُ}) & 
+		\textbf{Перевод} & 
+		\textbf{Примечание} \newline \scriptsize (или перевод масдара) \\
+		\hline
+		\hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{1. Помещение, мебель и техника} (\ar{الْمَكَانُ وَالْأَثَاثُ وَالْأَجْهِزَةُ})} \\ \hline
+		1 & \ar{مَطَابِخُ} & \ar{مَطْبَخٌ} & кухня & \scriptsize имя места (\ar{مَفْعَلٌ}) \\ \hline
+		2 & \ar{ثَلَّاجَاتٌ} & \ar{ثَلَّاجَةٌ} & холодильник & \scriptsize корень \ar{ث ل ج} (лёд) \\ \hline
+		3 & \ar{أَفْرَانٌ} & \ar{فُرْنٌ} & духовка, печь & \scriptsize — \\ \hline
+		4 & \ar{مَوَاقِدُ} & \ar{مَوْقِدٌ} & плита, конфорка & \scriptsize имя места (\ar{و ق د}) \\ \hline
+		5 & \ar{أَحْوَاضٌ} & \ar{حَوْضٌ} & раковина, мойка & \scriptsize — \\ \hline
+		6 & \ar{صَنَابِيرُ} & \ar{صُنْبُورٌ} & кран & \scriptsize син. \ar{حَنَفِيَّةٌ} \\ \hline
+		7 & \ar{طَاوِلَاتٌ} & \ar{طَاوِلَةٌ} & стол & \scriptsize обед. стол: \ar{مَائِدَةٌ} \\ \hline
+		8 & \ar{كَرَاسِيُّ} & \ar{كُرْسِيٌّ} & стул & \scriptsize — \\ \hline
+		9 & \ar{خَزَائِنُ} & \ar{خِزَانَةٌ} & шкаф (кухонный) & \scriptsize — \\ \hline
+		10 & \ar{سِلَالٌ} & \ar{سَلَّةُ الْمُهْمَلَاتِ} & мусорное ведро & \scriptsize досл. «корзина мусора» \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{2. Посуда и столовые приборы} (\ar{الْأَوَانِي وَأَدَوَاتُ الْمَائِدَةِ})} \\ \hline
+		11 & \ar{أَطْبَاقٌ} \sep{} \ar{صُحُونٌ} & \ar{طَبَقٌ} \sep{} \ar{صَحْنٌ} & тарелка & \scriptsize оба слова частые \\ \hline
+		12 & \ar{أَكْوَابٌ} & \ar{كُوبٌ} & стакан, чашка & \scriptsize — \\ \hline
+		13 & \ar{فَنَاجِينُ} & \ar{فِنْجَانٌ} & кофейная чашка & \scriptsize маленькая чашка \\ \hline
+		14 & \ar{أَبَارِيقُ} & \ar{إِبْرِيقٌ} & чайник, кувшин & \scriptsize — \\ \hline
+		15 & \ar{قُدُورٌ} & \ar{قِدْرٌ} & кастрюля & \scriptsize чаще жен. рода \\ \hline
+		16 & \ar{مَقَالٍ} & \ar{مِقْلَاةٌ} & сковорода & \scriptsize имя орудия (\ar{ق ل ي}) \\ \hline
+		17 & \ar{مَلَاعِقُ} & \ar{مِلْعَقَةٌ} & ложка & \scriptsize имя орудия (\ar{ل ع ق}) \\ \hline
+		18 & \ar{شَوْكَاتٌ} & \ar{شَوْكَةٌ} & вилка & \scriptsize также «колючка» \\ \hline
+		19 & \ar{سَكَاكِينُ} & \ar{سِكِّينٌ} & нож & \scriptsize м. или ж. род \\ \hline
+		20 & \ar{مَنَاشِفُ} & \ar{مِنْشَفَةٌ} & полотенце & \scriptsize имя орудия (\ar{ن ش ف}) \\ \hline
+		21 & \ar{إِسْفَنْجَاتٌ} & \ar{إِسْفَنْجَةٌ} & губка для мытья & \scriptsize — \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{3. Базовые кухонные глаголы} (\ar{أَفْعَالُ الْمَطْبَخِ الْأَسَاسِيَّةُ})} \\ \hline
+		22 & \ar{طَبْخٌ} & \vb{طَبَخَ}{يَطْبُخُ} & готовить, варить & \scriptsize готовка, варка \\ \hline
+		23 & \ar{غَسْلٌ} & \vb{غَسَلَ}{يَغْسِلُ} & мыть (посуду) & \scriptsize мытьё, стирка \\ \hline
+		24 & \ar{تَقْطِيعٌ} & \vb{قَطَّعَ}{يُقَطِّعُ} & нарезать & \scriptsize нарезка, разрезание \\ \hline
+		25 & \ar{قَلْيٌ} & \vb{قَلَى}{يَقْلِي} & жарить & \scriptsize жарка \\ \hline
+		26 & \ar{غَلْيٌ} & \vb{غَلَى}{يَغْلِي} & кипеть / кипятить & \scriptsize кипение, кипячение \\ \hline
+		27 & \ar{تَسْخِينٌ} & \vb{سَخَّنَ}{يُسَخِّنُ} & разогревать & \scriptsize разогрев, подогрев \\ \hline
+		28 & \ar{تَنْظِيفٌ} & \vb{نَظَّفَ}{يُنَظِّفُ} & чистить, убирать & \scriptsize чистка, уборка \\ \hline
+	\end{tabular}
+	
+\end{document}

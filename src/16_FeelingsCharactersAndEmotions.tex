@@ -1,0 +1,87 @@
+\documentclass[a4paper,12pt,portrait]{article}
+
+\usepackage[portrait, top=0.35cm, bottom=0.35cm, left=0.7cm, right=0.7cm]{geometry}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+% Scale=1.17 дает ~14pt для арабского текста относительно 12pt
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
+
+\usepackage{array}
+
+\renewcommand{\arraystretch}{0.96}
+\setlength{\tabcolsep}{3.5pt}
+
+\newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
+\newcommand{\sep}{\textrussian{\,/\,}}
+\newcommand{\vb}[2]{\ar{#2} \sep{} \ar{#1}}
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\normalsize \textbf{Тема №16: Чувства, характер и эмоции} (\ar{الْمَشَاعِرُ وَالطِّبَاعُ وَالْعَوَاطِفُ})}
+	\end{center}
+	
+	\vspace{-0.25cm}
+	
+	\noindent
+	\begin{tabular}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+			>{\centering\arraybackslash}m{4.1cm} | % 2. Жен. род / Мн. ч. / Масд.
+			>{\centering\arraybackslash}m{4.4cm} | % 3. Муж. род / Сущ. / Глагол
+			>{\raggedright\arraybackslash}m{4.8cm} | % 4. Перевод
+			>{\raggedright\arraybackslash}m{4.6cm}|} % 5. Антоним / Перевод масдара
+		\hline
+		\textbf{№} & 
+		\textbf{Жен. р. \sep{} Мн. ч. \sep{} Масд.} \newline \scriptsize (\ar{الْمُؤَنَّثُ \sep{} الْجَمْعُ \sep{} الْمَصْدَرُ}) & 
+		\textbf{Муж. р. \sep{} Слово \sep{} Глаг.} \newline \scriptsize (\ar{الْمُذَكَّرُ \sep{} الْكَلِمَةُ \sep{} الْفِعْلُ}) & 
+		\textbf{Перевод} & 
+		\textbf{Антоним \sep{} Примечание} \newline \scriptsize (или перевод масдара) \\
+		\hline
+		\hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{1. Черты характера и интеллект} (\ar{صِفَاتُ الشَّخْصِيَّةِ وَالذَّكَاءُ})} \\ \hline
+		1 & \ar{أَذْكِيَاءُ} \sep{} \ar{ذَكِيَّةٌ} & \ar{ذَكِيٌّ} & умный, сообразительный & \scriptsize ант. \ar{غَبِيٌّ} (глупый) \\ \hline
+		2 & \ar{حُكَمَاءُ} \sep{} \ar{حَكِيمَةٌ} & \ar{حَكِيمٌ} & мудрый & \scriptsize мудрость: \ar{حِكْمَةٌ} \\ \hline
+		3 & \ar{صَادِقَةٌ} & \ar{صَادِقٌ} & правдивый, искренний & \scriptsize ант. \ar{كَاذِبٌ} (лживый) \\ \hline
+		4 & \ar{شُجْعَانٌ} \sep{} \ar{شُجَاعَةٌ} & \ar{شُجَاعٌ} & смелый, храбрый & \scriptsize ант. \ar{جَبَانٌ} (трусливый) \\ \hline
+		5 & \ar{نَشِيطَةٌ} & \ar{نَشِيطٌ} & активный, энергичный & \scriptsize ант. \ar{كَسْلَانُ} (ленивый) \\ \hline
+		6 & \ar{مُجْتَهِدَةٌ} & \ar{مُجْتَهِدٌ} & старательный, усердный & \scriptsize VIII порода от \ar{ج ه د} \\ \hline
+		7 & \ar{مُتَوَاضِعَةٌ} & \ar{مُتَوَاضِعٌ} & скромный & \scriptsize ант. \ar{مُتَكَبِّرٌ} (высокомерный) \\ \hline
+		8 & \ar{لَطِيفَةٌ} & \ar{لَطِيفٌ} & добрый, мягкий, приятный & \scriptsize ант. \ar{قَاسٍ} (жёсткий, суровый) \\ \hline
+		9 & \ar{بُخَلَاءُ} \sep{} \ar{بَخِيلَةٌ} & \ar{بَخِيلٌ} & скупой, жадный & \scriptsize ант. \ar{كَرِيمٌ} (щедрый) \\ \hline
+		10 & \ar{عَادِلَةٌ} & \ar{عَادِلٌ} & справедливый & \scriptsize ант. \ar{ظَالِمٌ} (несправедливый) \\ \hline
+		11 & \ar{عُقُولٌ} & \ar{عَقْلٌ} & разум, ум, интеллект & \scriptsize разумный: \ar{عَاقِلٌ} \\ \hline
+		12 & \ar{نُفُوسٌ} \sep{} \ar{أَنْفُسٌ} & \ar{نَفْسٌ} & душа, личность, сам & \scriptsize женского рода \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{2. Эмоции и душевные состояния} (\ar{الْعَوَاطِفُ وَالْحَالَاتُ النَّفْسِيَّةُ})} \\ \hline
+		13 & \ar{مَشَاعِرُ} & \ar{شُعُورٌ} & чувство, ощущение & \scriptsize также: \ar{إِحْسَاسٌ} (мн. \ar{أَحَاسِيسُ}) \\ \hline
+		14 & \ar{سُعَدَاءُ} \sep{} \ar{سَعِيدَةٌ} & \ar{سَعِيدٌ} & счастливый & \scriptsize счастье: \ar{سَعَادَةٌ} \\ \hline
+		15 & \ar{حَزِينَةٌ} & \ar{حَزِينٌ} & грустный, печальный & \scriptsize ант. \ar{فَرِحٌ} \sep{} \ar{مَسْرُورٌ} (радостный) \\ \hline
+		16 & \ar{غَضْبَى} & \ar{غَضْبَانُ} & злой, разгневанный & \scriptsize гнев: \ar{غَضَبٌ} \\ \hline
+		17 & \ar{هَادِئَةٌ} & \ar{هَادِئٌ} & спокойный, тихий & \scriptsize спокойствие: \ar{هُدُوءٌ} \\ \hline
+		18 & \ar{قَلِقَةٌ} & \ar{قَلِقٌ} & встревоженный & \scriptsize тревога, беспокойство: \ar{قَلَقٌ} \\ \hline
+		19 & \ar{خَائِفَةٌ} & \ar{خَائِفٌ} & испуганный, боящийся & \scriptsize ант. \ar{مُطْمَئِنٌّ} (умиротворённый) \\ \hline
+		20 & \ar{مُتَعَجِّبَةٌ} & \ar{مُتَعَجِّبٌ} & удивлённый & \scriptsize удивление: \ar{تَعَجُّبٌ} \\ \hline
+		21 & \ar{آمَالٌ} & \ar{أَمَلٌ} & надежда & \scriptsize отчаяние: \ar{يَأْسٌ} \\ \hline
+		22 & \ar{ثِقَاتٌ} & \ar{ثِقَةٌ} & доверие, уверенность & \scriptsize уверенный: \ar{وَاثِقٌ} \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{3. Глаголы чувств и проявления эмоций} (\ar{أَفْعَالُ الْمَشَاعِرِ وَالْعَوَاطِفِ})} \\ \hline
+		23 & \ar{ضَحِكٌ} & \vb{ضَحِكَ}{يَضْحَكُ} & смеяться & \scriptsize смех \\ \hline
+		24 & \ar{بُكَاءٌ} & \vb{بَكَى}{يَبْكِي} & плакать & \scriptsize плач \\ \hline
+		25 & \ar{اِبْتِسَامٌ} \sep{} \ar{تَبَسُّمٌ} & \vb{اِبْتَسَمَ}{يَبْتَسِمُ} & улыбаться & \scriptsize улыбка (\ar{اِبْتِسَامَةٌ}) \\ \hline
+		26 & \ar{غَضَبٌ} & \vb{غَضِبَ}{يَغْضَبُ} & злиться, гневаться & \scriptsize гнев, злость \\ \hline
+		27 & \ar{صَبْرٌ} & \vb{صَبَرَ}{يَصْبِرُ} & терпеть, проявлять стойкость & \scriptsize терпение (с предл. \ar{عَلَى}) \\ \hline
+		28 & \ar{رِضًا} & \vb{رَضِيَ}{يَرْضَى} & быть довольным, соглашаться & \scriptsize довольство (с предл. \ar{عَنْ}) \\ \hline
+		29 & \ar{كُرْهٌ} \sep{} \ar{كَرَاهِيَةٌ} & \vb{كَرِهَ}{يَكْرَهُ} & ненавидеть, не любить & \scriptsize ненависть, неприязнь \\ \hline
+		30 & \ar{تَعَجُّبٌ} & \vb{تَعَجَّبَ}{يَتَعَجَّبُ} & удивляться & \scriptsize удивление (с предл. \ar{مِنْ}) \\ \hline
+		31 & \ar{قَلَقٌ} & \vb{قَلِقَ}{يَقْلَقُ} & беспокоиться, тревожиться & \scriptsize тревога, волнение \\ \hline
+		32 & \ar{اِطْمِئْنَانٌ} & \vb{اِطْمَأَنَّ}{يَطْمَئِنُّ} & успокаиваться, обретать покой & \scriptsize спокойствие, умиротворение \\ \hline
+		33 & \ar{ثِقَةٌ} & \vb{وَثِقَ}{يَثِقُ} & доверять, полагаться & \scriptsize доверие (с предл. \ar{بِـ} или \ar{فِي}) \\ \hline
+		34 & \ar{أَمَلٌ} & \vb{أَمَلَ}{يَأْمُلُ} & надеяться & \scriptsize надежда (с предл. \ar{فِي}) \\ \hline
+		35 & \ar{نَدَمٌ} & \vb{نَدِمَ}{يَنْدَمُ} & сожалеть, раскаиваться & \scriptsize сожаление, раскаяние (с \ar{عَلَى}) \\ \hline
+	\end{tabular}
+	
+\end{document}

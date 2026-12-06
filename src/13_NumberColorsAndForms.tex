@@ -1,0 +1,87 @@
+\documentclass[a4paper,12pt,portrait]{article}
+
+\usepackage[portrait, top=0.35cm, bottom=0.35cm, left=0.7cm, right=0.7cm]{geometry}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+% Scale=1.17 дает ~14pt для арабского текста относительно 12pt
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
+
+\usepackage{array}
+
+\renewcommand{\arraystretch}{0.96}
+\setlength{\tabcolsep}{3.5pt}
+
+\newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
+\newcommand{\sep}{\textrussian{\,/\,}}
+\newcommand{\vb}[2]{\ar{#2} \sep{} \ar{#1}}
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\normalsize \textbf{Тема №13: Числа, цвета и формы} (\ar{الْأَعْدَادُ وَالْأَلْوَانُ وَالْأَشْكَالُ})}
+	\end{center}
+	
+	\vspace{-0.25cm}
+	
+	\noindent
+	\begin{tabular}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+			>{\centering\arraybackslash}m{4.1cm} | % 2. Жен. род / Мн. ч. / Масд.
+			>{\centering\arraybackslash}m{4.4cm} | % 3. Муж. род / Число / Глагол
+			>{\raggedright\arraybackslash}m{4.8cm} | % 4. Перевод
+			>{\raggedright\arraybackslash}m{4.6cm}|} % 5. Примечание / Масдар
+		\hline
+		\textbf{№} & 
+		\textbf{Жен. р. \sep{} Мн. ч. \sep{} Масд.} \newline \scriptsize (\ar{الْمُؤَنَّثُ \sep{} الْجَمْعُ \sep{} الْمَصْدَرُ}) & 
+		\textbf{Муж. р. \sep{} Глагол} \newline \scriptsize (\ar{الْمُذَكَّرُ \sep{} الْفِعْلُ}) & 
+		\textbf{Перевод} & 
+		\textbf{Примечание} \newline \scriptsize (или перевод масдара) \\
+		\hline
+		\hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{1. Числа и счёт} (\ar{الْأَعْدَادُ وَالْعَدُّ})} \\ \hline
+		1 & \ar{أَصْفَارٌ} & \ar{صِفْرٌ} & ноль & \scriptsize отсюда слово «цифра» \\ \hline
+		2 & \ar{وَاحِدَةٌ} & \ar{وَاحِدٌ} & один & \scriptsize первый: \ar{أَوَّلُ} (ж. \ar{أُولَى}) \\ \hline
+		3 & \ar{اِثْنَتَانِ} & \ar{اِثْنَانِ} & два & \scriptsize второй: \ar{ثَانٍ} (ж. \ar{ثَانِيَةٌ}) \\ \hline
+		4 & \ar{ثَلَاثٌ} & \ar{ثَلَاثَةٌ} & три & \scriptsize обратный род с исчисляемым \\ \hline
+		5 & \ar{أَرْبَعٌ} & \ar{أَرْبَعَةٌ} & четыре & \scriptsize четвёртый: \ar{رَابِعٌ} \\ \hline
+		6 & \ar{خَمْسٌ} & \ar{خَمْسَةٌ} & пять & \scriptsize пятый: \ar{خَامِسٌ} \\ \hline
+		7 & \ar{سِتٌّ} & \ar{سِتَّةٌ} & шесть & \scriptsize шестой: \ar{سَادِسٌ} \\ \hline
+		8 & \ar{سَبْعٌ} & \ar{سَبْعَةٌ} & семь & \scriptsize седьмой: \ar{سَابِعٌ} \\ \hline
+		9 & \ar{ثَمَانٍ} & \ar{ثَمَانِيَةٌ} & восемь & \scriptsize восьмой: \ar{ثَامِنٌ} \\ \hline
+		10 & \ar{عَشْرٌ} & \ar{عَشَرَةٌ} & десять & \scriptsize девять: \ar{تِسْعَةٌ} \sep{} \ar{تِسْعٌ} \\ \hline
+		11 & — & \ar{عِشْرُونَ} & двадцать & \scriptsize тридцать: \ar{ثَلَاثُونَ} \\ \hline
+		12 & \ar{مِئَاتٌ} & \ar{مِئَةٌ} & сто, сотня & \scriptsize также пишется: \ar{مِائَةٌ} \\ \hline
+		13 & \ar{آلَافٌ} & \ar{أَلْفٌ} & тысяча & \scriptsize миллион: \ar{مِلْيُونٌ} \\ \hline
+		14 & \ar{أَنْصَافٌ} & \ar{نِصْفٌ} & половина (1/2) & \scriptsize треть: \ar{ثُلُثٌ}, четверть: \ar{رُبْعٌ} \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{2. Основные цвета и геометрические формы} (\ar{الْأَلْوَانُ وَالْأَشْكَالُ})} \\ \hline
+		15 & \ar{بَيْضَاءُ} & \ar{أَبْيَضُ} & белый & \scriptsize мн. ч. \ar{بِيضٌ} \\ \hline
+		16 & \ar{سَوْدَاءُ} & \ar{أَسْوَدُ} & чёрный & \scriptsize мн. ч. \ar{سُودٌ} \\ \hline
+		17 & \ar{حَمْرَاءُ} & \ar{أَحْمَرُ} & красный & \scriptsize мн. ч. \ar{حُمْرٌ} \\ \hline
+		18 & \ar{خَضْرَاءُ} & \ar{أَخْضَرُ} & зелёный & \scriptsize мн. ч. \ar{خُضْرٌ} \\ \hline
+		19 & \ar{زَرْقَاءُ} & \ar{أَزْرَقُ} & синий, голубой & \scriptsize мн. ч. \ar{زُرْقٌ} \\ \hline
+		20 & \ar{صَفْرَاءُ} & \ar{أَصْفَرُ} & жёлтый & \scriptsize мн. ч. \ar{صُفْرٌ} \\ \hline
+		21 & \ar{بُنِّيَّةٌ} & \ar{بُنِّيٌّ} & коричневый & \scriptsize от \ar{بُنٌّ} (кофейные зёрна) \\ \hline
+		22 & \ar{رَمَادِيَّةٌ} & \ar{رَمَادِيٌّ} & серый & \scriptsize от \ar{رَمَادٌ} (пепел) \\ \hline
+		23 & \ar{أَشْكَالٌ} & \ar{شَكْلٌ} & форма, фигура, вид & \scriptsize — \\ \hline
+		24 & \ar{دَوَائِرُ} & \ar{دَائِرَةٌ} & круг, окружность & \scriptsize круглый: \ar{دَائِرِيٌّ} \\ \hline
+		25 & \ar{مُرَبَّعَاتٌ} & \ar{مُرَبَّعٌ} & квадрат & \scriptsize от \ar{أَرْبَعَةٌ} (четыре) \\ \hline
+		26 & \ar{مُثَلَّثَاتٌ} & \ar{مُثَلَّثٌ} & треугольник & \scriptsize от \ar{ثَلَاثَةٌ} (три) \\ \hline
+		27 & \ar{خُطُوطٌ} & \ar{خَطٌّ} & линия, черта, почерк & \scriptsize прямой: \ar{مُسْتَقِيمٌ} \\ \hline
+		28 & \ar{نِقَاطٌ} & \ar{نُقْطَةٌ} & точка & \scriptsize — \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{3. Глаголы счёта и окрашивания} (\ar{أَفْعَالُ الْعَدِّ وَالتَّلْوِينِ})} \\ \hline
+		29 & \ar{عَدٌّ} & \vb{عَدَّ}{يَعُدُّ} & считать (пересчитывать) & \scriptsize счёт, подсчёт \\ \hline
+		30 & \ar{حِسَابٌ} & \vb{حَسَبَ}{يَحْسُبُ} & вычислять, подсчитывать & \scriptsize расчёт, арифметика \\ \hline
+		31 & \ar{جَمْعٌ} & \vb{جَمَعَ}{يَجْمَعُ} & складывать, собирать & \scriptsize сложение, сбор \\ \hline
+		32 & \ar{طَرْحٌ} & \vb{طَرَحَ}{يَطْرَحُ} & вычитать, отбрасывать & \scriptsize вычитание \\ \hline
+		33 & \ar{تَلْوِينٌ} & \vb{لَوَّنَ}{يُلَوِّنُ} & раскрашивать, красить & \scriptsize раскрашивание \\ \hline
+		34 & \ar{رَسْمٌ} & \vb{رَسَمَ}{يَرْسُمُ} & рисовать, чертить & \scriptsize рисование, рисунок \\ \hline
+		35 & \ar{تَقْسِيمٌ} & \vb{قَسَّمَ}{يُقَسِّمُ} & делить, разделять & \scriptsize деление, разделение \\ \hline
+	\end{tabular}
+	
+\end{document}

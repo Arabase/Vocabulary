@@ -1,0 +1,81 @@
+\documentclass[a4paper,12pt,portrait]{article}
+
+\usepackage[portrait, top=0.45cm, bottom=0.45cm, left=0.7cm, right=0.7cm]{geometry}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+% Scale=1.17 увеличивает арабский шрифт ровно до ~14pt относительно базовых 12pt
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
+
+\usepackage{array}
+
+\renewcommand{\arraystretch}{1.10}
+\setlength{\tabcolsep}{3.5pt}
+
+\newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
+\newcommand{\sep}{\textrussian{\,/\,}}
+% Макрос для глаголов: сначала Настоящее (слева), затем Прошедшее (справа)
+\newcommand{\vb}[2]{\ar{#2} \sep{} \ar{#1}}
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\normalsize \textbf{Тема №2: Еда и напитки} (\ar{الطَّعَامُ وَالشَّرَابُ})}
+	\end{center}
+	
+	\vspace{-0.2cm}
+	
+	\noindent
+	\begin{tabular}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+			>{\centering\arraybackslash}m{4.1cm} | % 2. Мн. число / Масдар
+			>{\centering\arraybackslash}m{4.4cm} | % 3. Ед. число / Глагол
+			>{\raggedright\arraybackslash}m{4.8cm} | % 4. Перевод
+			>{\raggedright\arraybackslash}m{4.6cm}|} % 5. Примечание / Масдар
+		\hline
+		\textbf{№} & 
+		\textbf{Мн. ч. \sep{} Масдар} \newline \scriptsize (\ar{الْجَمْعُ \sep{} الْمَصْدَرُ}) & 
+		\textbf{Ед. ч. \sep{} Глагол} \newline \scriptsize (\ar{الْمُفْرَدُ \sep{} الْفِعْلُ}) & 
+		\textbf{Перевод} & 
+		\textbf{Примечание} \newline \scriptsize (или перевод масдара) \\
+		\hline
+		\hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{1. Основные продукты} (\ar{الْأَطْعِمَةُ الْأَسَاسِيَّةُ})} \\ \hline
+		1 & \ar{أَطْعِمَةٌ} & \ar{طَعَامٌ} & еда, пища & \scriptsize син. \ar{أَكْلٌ} \\ \hline
+		2 & \ar{أَخْبَازٌ} & \ar{خُبْزٌ} & хлеб & \scriptsize буханка: \ar{رَغِيفٌ} \\ \hline
+		3 & \ar{لُحُومٌ} & \ar{لَحْمٌ} & мясо & \scriptsize кусок мяса: \ar{لَحْمَةٌ} \\ \hline
+		4 & \ar{دَجَاجٌ} & \ar{دَجَاجَةٌ} & курица & \scriptsize \ar{دَجَاجٌ} — собир. \\ \hline
+		5 & \ar{أَسْمَاكٌ} & \ar{سَمَكٌ} & рыба & \scriptsize одна рыбка: \ar{سَمَكَةٌ} \\ \hline
+		6 & \ar{بَيْضٌ} & \ar{بَيْضَةٌ} & яйцо & \scriptsize \ar{بَيْضٌ} — собир. (яйца) \\ \hline
+		7 & \ar{أَجْبَانٌ} & \ar{جُبْنٌ} & сыр & \scriptsize также \ar{جُبْنَةٌ} \\ \hline
+		8 & \ar{زُبَدٌ} & \ar{زُبْدَةٌ} & сливочное масло & \scriptsize раст. масло: \ar{زَيْتٌ} \\ \hline
+		9 & — & \ar{أُرْزٌ} \sep{} \ar{رُزٌّ} & рис & \scriptsize неисчисляемое \\ \hline
+		10 & \ar{أَمْلَاحٌ} & \ar{مِلْحٌ} & соль & \scriptsize — \\ \hline
+		11 & \ar{سُكَّرِيَّاتٌ} & \ar{سُكَّرٌ} & сахар & \scriptsize — \\ \hline
+		12 & \ar{أَعْسَالٌ} & \ar{عَسَلٌ} & мёд & \scriptsize — \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{2. Овощи, фрукты и напитки} (\ar{الْخَضْرَاوَاتُ وَالْفَوَاكِهُ وَالْمَشْرُوبَاتُ})} \\ \hline
+		13 & \ar{خَضْرَاوَاتٌ} & \ar{خُضَارٌ} & овощи & \scriptsize от корня \ar{خ ض ر} (зелёный) \\ \hline
+		14 & \ar{فَوَاكِهُ} & \ar{فَاكِهَةٌ} & фрукт & \scriptsize — \\ \hline
+		15 & \ar{تُفَّاحٌ} & \ar{تُفَّاحَةٌ} & яблоко & \scriptsize \ar{تُفَّاحٌ} — собир. (яблоки) \\ \hline
+		16 & \ar{تُمُورٌ} & \ar{تَمْرٌ} & финики & \scriptsize один финик: \ar{تَمْرَةٌ} \\ \hline
+		17 & \ar{مِيَاهٌ} & \ar{مَاءٌ} & вода & \scriptsize корень \ar{م و ه} \\ \hline
+		18 & \ar{أَلْبَانٌ} & \ar{لَبَنٌ} & молоко / кефир & \scriptsize молоко также: \ar{حَلِيبٌ} \\ \hline
+		19 & \ar{أَنْوَاعُ الشَّايِ} & \ar{شَايٌ} & чай & \scriptsize заимствованное слово \\ \hline
+		20 & \ar{قَهَاوٍ} & \ar{قَهْوَةٌ} & кофе & \scriptsize мн. ч. также значит «кафе» \\ \hline
+		21 & \ar{عَصَائِرُ} & \ar{عَصِيرٌ} & сок & \scriptsize от \ar{عَصَرَ} (выжимать) \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{3. Вкусы, приёмы пищи и глаголы} (\ar{الْمَذَاقُ وَالْوَجَبَاتُ وَالْأَفْعَالُ})} \\ \hline
+		22 & \ar{وَجَبَاتٌ} & \ar{وَجْبَةٌ} & приём пищи, блюдо & \scriptsize завтрак/обед/ужин — ниже \\ \hline
+		23 & — & \ar{فُطُورٌ} \sep{} \ar{غَدَاءٌ} \sep{} \ar{عَشَاءٌ} & завтрак / обед / ужин & \scriptsize три главных приёма пищи \\ \hline
+		24 & — & \ar{حُلْوٌ} \sep{} \ar{مَالِحٌ} & сладкий / солёный & \scriptsize горький: \ar{مُرٌّ}, кислый: \ar{حَامِضٌ} \\ \hline
+		25 & \ar{أَكْلٌ} & \vb{أَكَلَ}{يَأْكُلُ} & есть, кушать & \scriptsize еда, приём пищи \\ \hline
+		26 & \ar{شُرْبٌ} & \vb{شَرِبَ}{يَشْرَبُ} & пить & \scriptsize питьё \\ \hline
+		27 & \ar{تَذَوُّقٌ} & \vb{تَذَوَّقَ}{يَتَذَوَّقُ} & пробовать на вкус & \scriptsize дегустация, пробование \\ \hline
+		28 & \ar{شِبَعٌ} & \vb{شَبِعَ}{يَشْبَعُ} & насытиться, наесться & \scriptsize сытость (ант. \ar{جَاعَ} — голодать) \\ \hline
+	\end{tabular}
+	
+\end{document}

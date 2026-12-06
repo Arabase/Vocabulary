@@ -1,0 +1,87 @@
+\documentclass[a4paper,12pt,portrait]{article}
+
+\usepackage[portrait, top=0.35cm, bottom=0.35cm, left=0.7cm, right=0.7cm]{geometry}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+% Scale=1.17 дает ~14pt для арабского текста относительно 12pt
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
+
+\usepackage{array}
+
+\renewcommand{\arraystretch}{0.96}
+\setlength{\tabcolsep}{3.5pt}
+
+\newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
+\newcommand{\sep}{\textrussian{\,/\,}}
+\newcommand{\vb}[2]{\ar{#2} \sep{} \ar{#1}}
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\normalsize \textbf{Тема №4: Семья и люди} (\ar{الْأُسْرَةُ وَالنَّاسُ})}
+	\end{center}
+	
+	\vspace{-0.25cm}
+	
+	\noindent
+	\begin{tabular}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+			>{\centering\arraybackslash}m{4.1cm} | % 2. Мн. число / Масдар
+			>{\centering\arraybackslash}m{4.4cm} | % 3. Ед. число / Глагол
+			>{\raggedright\arraybackslash}m{4.8cm} | % 4. Перевод
+			>{\raggedright\arraybackslash}m{4.6cm}|} % 5. Примечание / Масдар
+		\hline
+		\textbf{№} & 
+		\textbf{Мн. ч. \sep{} Масдар} \newline \scriptsize (\ar{الْجَمْعُ \sep{} الْمَصْدَرُ}) & 
+		\textbf{Ед. ч. \sep{} Глагол} \newline \scriptsize (\ar{الْمُفْرَدُ \sep{} الْفِعْلُ}) & 
+		\textbf{Перевод} & 
+		\textbf{Примечание} \newline \scriptsize (или перевод масдара) \\
+		\hline
+		\hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{1. Семья и близкие родственники} (\ar{الْأُسْرَةُ وَالْأَقَارِبُ})} \\ \hline
+		1 & \ar{أُسَرٌ} & \ar{أُسْرَةٌ} & семья & \scriptsize син. \ar{عَائِلَةٌ} (мн. \ar{عَائِلَاتٌ}) \\ \hline
+		2 & \ar{آبَاءٌ} & \ar{أَبٌ} & отец & \scriptsize в сопряж. сост.: \ar{أَبُو} \\ \hline
+		3 & \ar{أُمَّهَاتٌ} & \ar{أُمٌّ} & мать & \scriptsize — \\ \hline
+		4 & \ar{وَالِدُونَ} & \ar{وَالِدٌ} & родители & \scriptsize в знач. «родители» употр. дв. ч. \ar{وَالِدَانِ} \\ \hline
+		5 & \ar{أَبْنَاءٌ} & \ar{اِبْنٌ} & сын & \scriptsize также: \ar{وَلَدٌ} (мн. \ar{أَوْلَادٌ}) \\ \hline
+		6 & \ar{بَنَاتٌ} & \ar{بِنْتٌ} & дочь, девочка & \scriptsize также: \ar{اِبْنَةٌ} \\ \hline
+		7 & \ar{إِخْوَةٌ} \sep{} \ar{إِخْوَانٌ} & \ar{أَخٌ} & брат & \scriptsize \ar{إِخْوَةٌ} — родные, \ar{إِخْوَانٌ} — друзья \\ \hline
+		8 & \ar{أَخَوَاتٌ} & \ar{أُخْتٌ} & сестра & \scriptsize — \\ \hline
+		9 & \ar{أَجْدَادٌ} & \ar{جَدٌّ} & дедушка & \scriptsize бабушка: \ar{جَدَّةٌ} (мн. \ar{جَدَّاتٌ}) \\ \hline
+		10 & \ar{أَحْفَادٌ} & \ar{حَفِيدٌ} & внук & \scriptsize внучка: \ar{حَفِيدَةٌ} \\ \hline
+		11 & \ar{أَعْمَامٌ} & \ar{عَمٌّ} & дядя (по отцу) & \scriptsize тётя по отцу: \ar{عَمَّةٌ} \\ \hline
+		12 & \ar{أَخْوَالٌ} & \ar{خَالٌ} & дядя (по матери) & \scriptsize тётя по матери: \ar{خَالَةٌ} \\ \hline
+		13 & \ar{أَزْوَاجٌ} & \ar{زَوْجٌ} & муж, супруг & \scriptsize жена: \ar{زَوْجَةٌ} (мн. \ar{زَوْجَاتٌ}) \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{2. Люди, возраст и окружение} (\ar{النَّاسُ وَالْعُمْرُ وَالْمُجْتَمَعُ})} \\ \hline
+		14 & \ar{نَاسٌ} & \ar{إِنْسَانٌ} & человек & \scriptsize \ar{نَاسٌ} — люди (собир.) \\ \hline
+		15 & \ar{رِجَالٌ} & \ar{رَجُلٌ} & мужчина & \scriptsize — \\ \hline
+		16 & \ar{نِسَاءٌ} & \ar{اِمْرَأَةٌ} & женщина & \scriptsize мн. ч. от другого корня \\ \hline
+		17 & \ar{أَطْفَالٌ} & \ar{طِفْلٌ} & ребёнок, малыш & \scriptsize девочка-малышка: \ar{طِفْلَةٌ} \\ \hline
+		18 & \ar{شَبَابٌ} & \ar{شَابٌّ} & юноша, парень & \scriptsize девушка: \ar{فَتَاةٌ} (мн. \ar{فَتَيَاتٌ}) \\ \hline
+		19 & \ar{شُيُوخٌ} & \ar{شَيْخٌ} & старик, старейшина & \scriptsize также: учёный, шейх \\ \hline
+		20 & \ar{أَصْدِقَاءُ} & \ar{صَدِيقٌ} & друг & \scriptsize подруга: \ar{صَدِيقَةٌ} \\ \hline
+		21 & \ar{جِيرَانٌ} & \ar{جَارٌ} & сосед & \scriptsize соседка: \ar{جَارَةٌ} \\ \hline
+		22 & \ar{ضُيُوفٌ} & \ar{ضَيْفٌ} & гость & \scriptsize гостья: \ar{ضَيْفَةٌ} \\ \hline
+		23 & \ar{أَعْمَارٌ} & \ar{عُمْرٌ} & возраст, жизнь & \scriptsize син. \ar{سِنٌّ} (мн. \ar{أَسْنَانٌ}) \\ \hline
+		24 & \ar{أَسْمَاءٌ} & \ar{اِسْمٌ} & имя & \scriptsize фамилия: \ar{لَقَبٌ} (мн. \ar{أَلْقَابٌ}) \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{3. Глаголы отношений и жизни} (\ar{أَفْعَالُ الْعَلَاقَاتِ وَالْحَيَاةِ})} \\ \hline
+		25 & \ar{وِلَادَةٌ} & \vb{وَلَدَ}{يَلِدُ} & рождать & \scriptsize рождение \\ \hline
+		26 & \ar{تَرْبِيَةٌ} & \vb{رَبَّى}{يُرَبِّي} & воспитывать, растить & \scriptsize воспитание \\ \hline
+		27 & \ar{زَوَاجٌ} & \vb{تَزَوَّجَ}{يَتَزَوَّجُ} & жениться, выходить замуж & \scriptsize брак, женитьба \\ \hline
+		28 & \ar{حُبٌّ} \sep{} \ar{مَحَبَّةٌ} & \vb{أَحَبَّ}{يُحِبُّ} & любить & \scriptsize любовь \\ \hline
+		29 & \ar{اِحْتِرَامٌ} & \vb{اِحْتَرَمَ}{يَحْتَرِمُ} & уважать & \scriptsize уважение \\ \hline
+		30 & \ar{مُسَاعَدَةٌ} & \vb{سَاعَدَ}{يُسَاعِدُ} & помогать & \scriptsize помощь \\ \hline
+		31 & \ar{زِيَارَةٌ} & \vb{زَارَ}{يَزُورُ} & навещать, посещать & \scriptsize визит, посещение \\ \hline
+		32 & \ar{تَعَارُفٌ} & \vb{تَعَارَفَ}{يَتَعَارَفُ} & знакомиться друг с другом & \scriptsize знакомство \\ \hline
+		33 & \ar{تَعَاوُنٌ} & \vb{تَعَاوَنَ}{يَتَعَاوَنُ} & сотрудничать, помогать & \scriptsize сотрудничество, взаимопомощь \\ \hline
+		34 & \ar{عَيْشٌ} \sep{} \ar{حَيَاةٌ} & \vb{عَاشَ}{يَعِيشُ} & жить & \scriptsize жизнь, проживание \\ \hline
+		35 & \ar{مَوْتٌ} & \vb{مَاتَ}{يَمُوتُ} & умирать & \scriptsize смерть \\ \hline
+	\end{tabular}
+	
+\end{document}
