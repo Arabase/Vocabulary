@@ -1,0 +1,87 @@
+\documentclass[a4paper,12pt,portrait]{article}
+
+\usepackage[portrait, top=0.35cm, bottom=0.35cm, left=0.7cm, right=0.7cm]{geometry}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+% Scale=1.17 дает ~14pt для арабского текста относительно 12pt
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
+
+\usepackage{array}
+
+\renewcommand{\arraystretch}{0.96}
+\setlength{\tabcolsep}{3.5pt}
+
+\newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
+\newcommand{\sep}{\textrussian{\,/\,}}
+\newcommand{\vb}[2]{\ar{#2} \sep{} \ar{#1}}
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\normalsize \textbf{Тема №9: Учёба, работа и книги} (\ar{الدِّرَاسَةُ وَالْعَمَلُ وَالْكُتُبُ})}
+	\end{center}
+	
+	\vspace{-0.25cm}
+	
+	\noindent
+	\begin{tabular}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+			>{\centering\arraybackslash}m{4.1cm} | % 2. Мн. число / Масдар
+			>{\centering\arraybackslash}m{4.4cm} | % 3. Ед. число / Глагол
+			>{\raggedright\arraybackslash}m{4.8cm} | % 4. Перевод
+			>{\raggedright\arraybackslash}m{4.6cm}|} % 5. Примечание / Масдар
+		\hline
+		\textbf{№} & 
+		\textbf{Мн. ч. \sep{} Масдар} \newline \scriptsize (\ar{الْجَمْعُ \sep{} الْمَصْدَرُ}) & 
+		\textbf{Ед. ч. \sep{} Глагол} \newline \scriptsize (\ar{الْمُفْرَدُ \sep{} الْفِعْلُ}) & 
+		\textbf{Перевод} & 
+		\textbf{Примечание} \newline \scriptsize (или перевод масдара) \\
+		\hline
+		\hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{1. Книги, письмо и учёба} (\ar{الْكُتُبُ وَالْكِتَابَةُ وَالدِّرَاسَةُ})} \\ \hline
+		1 & \ar{كُتُبٌ} & \ar{كِتَابٌ} & книга & \scriptsize письмо (послание): \ar{رِسَالَةٌ} \\ \hline
+		2 & \ar{دَفَاتِرُ} & \ar{دَفْتَرٌ} & тетрадь & \scriptsize блокнот: \ar{مُفَكِّرَةٌ} \\ \hline
+		3 & \ar{أَقْلَامٌ} & \ar{قَلَمٌ} & ручка, карандаш & \scriptsize карандаш: \ar{قَلَمُ رَصَاصٍ} \\ \hline
+		4 & \ar{أَوْرَاقٌ} & \ar{وَرَقَةٌ} & лист бумаги & \scriptsize собир. \ar{وَرَقٌ} (бумага) \\ \hline
+		5 & \ar{مَكَاتِبُ} & \ar{مَكْتَبٌ} & письменный стол, офис & \scriptsize библиотека: \ar{مَكْتَبَةٌ} \\ \hline
+		6 & \ar{دُرُوسٌ} & \ar{دَرْسٌ} & урок, занятие & \scriptsize предмет: \ar{مَادَّةٌ} (мн. \ar{مَوَادُّ}) \\ \hline
+		7 & \ar{اِمْتِحَانَاتٌ} & \ar{اِمْتِحَانٌ} & экзамен & \scriptsize тест: \ar{اِخْتِبَارٌ} (мн. \ar{اِخْتِبَارَاتٌ}) \\ \hline
+		8 & \ar{أَسْئِلَةٌ} & \ar{سُؤَالٌ} & вопрос & \scriptsize ответ: \ar{جَوَابٌ} (мн. \ar{أَجْوِبَةٌ}) \\ \hline
+		9 & \ar{عُلُومٌ} & \ar{عِلْمٌ} & знание, наука & \scriptsize учёный: \ar{عَالِمٌ} (мн. \ar{عُلَمَاءُ}) \\ \hline
+		10 & \ar{لُغَاتٌ} & \ar{لُغَةٌ} & язык & \scriptsize арабский язык: \ar{اللُّغَةُ الْعَرَبِيَّةُ} \\ \hline
+		11 & \ar{كَلِمَاتٌ} & \ar{كَلِمَةٌ} & слово & \scriptsize предложение: \ar{جُمْلَةٌ} (мн. \ar{جُمَلٌ}) \\ \hline
+		12 & \ar{حُرُوفٌ} & \ar{حَرْفٌ} & буква, частица & \scriptsize — \\ \hline
+		13 & \ar{طُلَّابٌ} & \ar{طَالِبٌ} & ученик, студент & \scriptsize студентка: \ar{طَالِبَةٌ} \\ \hline
+		14 & \ar{مُعَلِّمُونَ} & \ar{مُعَلِّمٌ} & учитель, преподаватель & \scriptsize син. \ar{أُسْتَاذٌ} (мн. \ar{أَسَاتِذَةٌ}) \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{2. Работа и профессии} (\ar{الْعَمَلُ وَالْمِهَنُ})} \\ \hline
+		15 & \ar{أَعْمَالٌ} & \ar{عَمَلٌ} & работа, дело, поступок & \scriptsize рабочий: \ar{عَامِلٌ} (мн. \ar{عُمَّالٌ}) \\ \hline
+		16 & \ar{مِهَنٌ} & \ar{مِهْنَةٌ} & профессия, ремесло & \scriptsize должность: \ar{وَظِيفَةٌ} (мн. \ar{وَظَائِفُ}) \\ \hline
+		17 & \ar{شَرِكَاتٌ} & \ar{شَرِكَةٌ} & компания, фирма & \scriptsize завод, фабрика: \ar{مَصْنَعٌ} \\ \hline
+		18 & \ar{مُدِيرُونَ} & \ar{مُدِيرٌ} & директор, руководитель & \scriptsize мн. ч. также: \ar{مُدَرَاءُ} \\ \hline
+		19 & \ar{مُوَظَّفُونَ} & \ar{مُوَظَّفٌ} & сотрудник, служащий & \scriptsize сотрудница: \ar{مُوَظَّفَةٌ} \\ \hline
+		20 & \ar{مُهَنْدِسُونَ} & \ar{مُهَنْدِسٌ} & инженер & \scriptsize архитектор: \ar{مُهَنْدِسٌ مِعْمَارِيٌّ} \\ \hline
+		21 & \ar{تُجَّارٌ} & \ar{تَاجِرٌ} & торговец, бизнесмен & \scriptsize торговля: \ar{تِجَارَةٌ} \\ \hline
+		22 & \ar{أَجْهِزَةُ حَاسُوبٍ} & \ar{حَاسُوبٌ} & компьютер & \scriptsize также: \ar{كُمْبِيُوتَر} \\ \hline
+		23 & \ar{هَوَاتِفُ} & \ar{هَاتِفٌ} & телефон & \scriptsize мобильный: \ar{جَوَّالٌ} \sep{} \ar{مَحْمُولٌ} \\ \hline
+		24 & \ar{رَوَاتِبُ} & \ar{رَاتِبٌ} & зарплата & \scriptsize син. \ar{أَجْرٌ} (мн. \ar{أُجُورٌ}) \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{3. Глаголы учёбы и труда} (\ar{أَفْعَالُ الدِّرَاسَةِ وَالْعَمَلِ})} \\ \hline
+		25 & \ar{قِرَاءَةٌ} & \vb{قَرَأَ}{يَقْرَأُ} & читать & \scriptsize чтение \\ \hline
+		26 & \ar{كِتَابَةٌ} & \vb{كَتَبَ}{يَكْتُبُ} & писать & \scriptsize письмо (процесс), написание \\ \hline
+		27 & \ar{دِرَاسَةٌ} & \vb{دَرَسَ}{يَدْرُسُ} & учиться, изучать & \scriptsize учёба, изучение \\ \hline
+		28 & \ar{تَعَلُّمٌ} & \vb{تَعَلَّمَ}{يَتَعَلَّمُ} & учиться (чему-то), познавать & \scriptsize обучение, познание \\ \hline
+		29 & \ar{تَعْلِيمٌ} & \vb{عَلَّمَ}{يُعَلِّمُ} & обучать, учить (кого-то) & \scriptsize обучение, преподавание \\ \hline
+		30 & \ar{حِفْظٌ} & \vb{حَفِظَ}{يَحْفَظُ} & заучивать наизусть, беречь & \scriptsize заучивание, сохранение \\ \hline
+		31 & \ar{فَهْمٌ} & \vb{فَهِمَ}{يَفْهَمُ} & понимать & \scriptsize понимание \\ \hline
+		32 & \ar{سُؤَالٌ} & \vb{سَأَلَ}{يَسْأَلُ} & спрашивать, просить & \scriptsize вопрос, просьба \\ \hline
+		33 & \ar{إِجَابَةٌ} & \vb{أَجَابَ}{يُجِيبُ} & отвечать & \scriptsize ответ \\ \hline
+		34 & \ar{عَمَلٌ} & \vb{عَمِلَ}{يَعْمَلُ} & работать, делать & \scriptsize работа, труд, деяние \\ \hline
+		35 & \ar{نَجَاحٌ} & \vb{نَجَحَ}{يَنْجَحُ} & преуспевать, сдавать экзамен & \scriptsize успех, сдача экзамена \\ \hline
+	\end{tabular}
+	
+\end{document}

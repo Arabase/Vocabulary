@@ -1,0 +1,87 @@
+\documentclass[a4paper,12pt,portrait]{article}
+
+\usepackage[portrait, top=0.35cm, bottom=0.35cm, left=0.7cm, right=0.7cm]{geometry}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+% Scale=1.17 дает ~14pt для арабского текста относительно 12pt
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
+
+\usepackage{array}
+
+\renewcommand{\arraystretch}{0.96}
+\setlength{\tabcolsep}{3.5pt}
+
+\newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
+\newcommand{\sep}{\textrussian{\,/\,}}
+\newcommand{\vb}[2]{\ar{#2} \sep{} \ar{#1}}
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\normalsize \textbf{Тема №12: Прилагательные и антонимы} (\ar{الصِّفَاتُ وَالْأَضْدَادُ})}
+	\end{center}
+	
+	\vspace{-0.25cm}
+	
+	\noindent
+	\begin{tabular}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+			>{\centering\arraybackslash}m{4.1cm} | % 2. Мн. число / Жен. род / Масдар
+			>{\centering\arraybackslash}m{4.4cm} | % 3. Муж. род / Глагол
+			>{\raggedright\arraybackslash}m{4.8cm} | % 4. Перевод
+			>{\raggedright\arraybackslash}m{4.6cm}|} % 5. Антоним / Примечание
+		\hline
+		\textbf{№} & 
+		\textbf{Мн. ч. \sep{} Жен. р. \sep{} Масд.} \newline \scriptsize (\ar{الْجَمْعُ \sep{} الْمُؤَنَّثُ \sep{} الْمَصْدَرُ}) & 
+		\textbf{Муж. р. \sep{} Глагол} \newline \scriptsize (\ar{الْمُذَكَّرُ \sep{} الْفِعْلُ}) & 
+		\textbf{Перевод} & 
+		\textbf{Антоним \sep{} Примечание} \newline \scriptsize (или перевод масдара) \\
+		\hline
+		\hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{1. Размеры, расстояния и количество} (\ar{الْأَحْجَامُ وَالْمَسَافَاتُ وَالْكَمِّيَّةُ})} \\ \hline
+		1 & \ar{كِبَارٌ} \sep{} \ar{كَبِيرَةٌ} & \ar{كَبِيرٌ} & большой, старший & \scriptsize ант. \ar{صَغِيرٌ} (маленький) \\ \hline
+		2 & \ar{صِغَارٌ} \sep{} \ar{صَغِيرَةٌ} & \ar{صَغِيرٌ} & маленький, младший & \scriptsize ант. \ar{كَبِيرٌ} (большой) \\ \hline
+		3 & \ar{طِوَالٌ} \sep{} \ar{طَوِيلَةٌ} & \ar{طَوِيلٌ} & длинный, высокий & \scriptsize ант. \ar{قَصِيرٌ} (короткий) \\ \hline
+		4 & \ar{قِصَارٌ} \sep{} \ar{قَصِيرَةٌ} & \ar{قَصِيرٌ} & короткий, низкий & \scriptsize ант. \ar{طَوِيلٌ} (длинный) \\ \hline
+		5 & \ar{وَاسِعَةٌ} & \ar{وَاسِعٌ} & широкий, просторный & \scriptsize ант. \ar{ضَيِّقٌ} (узкий, тесный) \\ \hline
+		6 & \ar{ضَيِّقَةٌ} & \ar{ضَيِّقٌ} & узкий, тесный & \scriptsize ант. \ar{وَاسِعٌ} (широкий) \\ \hline
+		7 & \ar{بَعِيدَةٌ} & \ar{بَعِيدٌ} & далёкий & \scriptsize ант. \ar{قَرِيبٌ} (близкий) \\ \hline
+		8 & \ar{قَرِيبَةٌ} & \ar{قَرِيبٌ} & близкий & \scriptsize ант. \ar{بَعِيدٌ} (далёкий) \\ \hline
+		9 & \ar{كَثِيرَةٌ} & \ar{كَثِيرٌ} & многочисленный, многий & \scriptsize ант. \ar{قَلِيلٌ} (малочисленный) \\ \hline
+		10 & \ar{قَلِيلَةٌ} & \ar{قَلِيلٌ} & малочисленный, малый & \scriptsize ант. \ar{كَثِيرٌ} (многий) \\ \hline
+		11 & \ar{مُمْتَلِئَةٌ} & \ar{مُمْتَلِئٌ} & полный, наполненный & \scriptsize ант. \ar{فَارِغٌ} (пустой) \\ \hline
+		12 & \ar{فَارِغَةٌ} & \ar{فَارِغٌ} & пустой, свободный & \scriptsize ант. \ar{مُمْتَلِئٌ} (полный) \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{2. Качества, вес и свойства} (\ar{الصِّفَاتُ وَالْوَزْنُ وَالْخَصَائِصُ})} \\ \hline
+		13 & \ar{جَيِّدَةٌ} & \ar{جَيِّدٌ} & хороший, качественный & \scriptsize ант. \ar{سَيِّئٌ} (плохой) \\ \hline
+		14 & \ar{سَيِّئَةٌ} & \ar{سَيِّئٌ} & плохой, дурной & \scriptsize ант. \ar{جَيِّدٌ} (хороший) \\ \hline
+		15 & \ar{سَهْلَةٌ} & \ar{سَهْلٌ} & лёгкий (простой) & \scriptsize ант. \ar{صَعْبٌ} (трудный) \\ \hline
+		16 & \ar{صَعْبَةٌ} & \ar{صَعْبٌ} & трудный, сложный & \scriptsize ант. \ar{سَهْلٌ} (лёгкий) \\ \hline
+		17 & \ar{ثَقِيلَةٌ} & \ar{ثَقِيلٌ} & тяжёлый (по весу) & \scriptsize ант. \ar{خَفِيفٌ} (лёгкий по весу) \\ \hline
+		18 & \ar{خَفِيفَةٌ} & \ar{خَفِيفٌ} & лёгкий (по весу) & \scriptsize ант. \ar{ثَقِيلٌ} (тяжёлый) \\ \hline
+		19 & \ar{سَرِيعَةٌ} & \ar{سَرِيعٌ} & быстрый & \scriptsize ант. \ar{بَطِيءٌ} (медленный) \\ \hline
+		20 & \ar{بَطِيئَةٌ} & \ar{بَطِيءٌ} & медленный & \scriptsize ант. \ar{سَرِيعٌ} (быстрый) \\ \hline
+		21 & \ar{نَظِيفَةٌ} & \ar{نَظِيفٌ} & чистый & \scriptsize ант. \ar{وَسِخٌ} \sep{} \ar{قَذِرٌ} (грязный) \\ \hline
+		22 & \ar{وَسِخَةٌ} & \ar{وَسِخٌ} & грязный & \scriptsize ант. \ar{نَظِيفٌ} (чистый) \\ \hline
+		23 & \ar{قَوِيَّةٌ} & \ar{قَوِيٌّ} & сильный & \scriptsize ант. \ar{ضَعِيفٌ} (слабый) \\ \hline
+		24 & \ar{ضَعِيفَةٌ} & \ar{ضَعِيفٌ} & слабый & \scriptsize ант. \ar{قَوِيٌّ} (сильный) \\ \hline
+		25 & \ar{جَمِيلَةٌ} & \ar{جَمِيلٌ} & красивый, прекрасный & \scriptsize ант. \ar{قَبِيحٌ} (некрасивый) \\ \hline
+		26 & \ar{مُهِمَّةٌ} & \ar{مُهِمٌّ} & важный & \scriptsize ант. \ar{تَافِهٌ} (незначительный) \\ \hline
+		27 & \ar{مُفِيدَةٌ} & \ar{مُفِيدٌ} & полезный & \scriptsize ант. \ar{ضَارٌّ} (вредный) \\ \hline
+		28 & \ar{مُمْكِنَةٌ} & \ar{مُمْكِنٌ} & возможный & \scriptsize ант. \ar{مُسْتَحِيلٌ} (невозможный) \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{3. Глаголы изменения качеств} (\ar{أَفْعَالُ تَغْيِيرِ الصِّفَاتِ})} \\ \hline
+		29 & \ar{كِبَرٌ} & \vb{كَبُرَ}{يَكْبُرُ} & расти, становиться большим & \scriptsize рост, старение \\ \hline
+		30 & \ar{زِيَادَةٌ} & \vb{زَادَ}{يَزِيدُ} & увеличиваться, прибавлять & \scriptsize увеличение, прибавка \\ \hline
+		31 & \ar{نَقْصٌ} \sep{} \ar{نُقْصَانٌ} & \vb{نَقَصَ}{يَنْقُصُ} & уменьшаться, не хватать & \scriptsize уменьшение, недостаток \\ \hline
+		32 & \ar{تَسْهِيلٌ} & \vb{سَهَّلَ}{يُسَهِّلُ} & облегчать, упрощать & \scriptsize облегчение, упрощение \\ \hline
+		33 & \ar{تَقْوِيَةٌ} & \vb{قَوَّى}{يُقَوِّي} & усиливать, укреплять & \scriptsize усиление, укрепление \\ \hline
+		34 & \ar{إِصْلَاحٌ} & \vb{أَصْلَحَ}{يُصْلِحُ} & исправлять, чинить & \scriptsize исправление, ремонт \\ \hline
+		35 & \ar{إِفْسَادٌ} & \vb{أَفْسَدَ}{يُفْسِدُ} & портить, приводить в негодность & \scriptsize порча, вредительство \\ \hline
+	\end{tabular}
+	
+\end{document}

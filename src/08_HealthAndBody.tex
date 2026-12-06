@@ -1,0 +1,87 @@
+\documentclass[a4paper,12pt,portrait]{article}
+
+\usepackage[portrait, top=0.35cm, bottom=0.35cm, left=0.7cm, right=0.7cm]{geometry}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+% Scale=1.17 дает ~14pt для арабского текста относительно 12pt
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
+
+\usepackage{array}
+
+\renewcommand{\arraystretch}{0.96}
+\setlength{\tabcolsep}{3.5pt}
+
+\newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
+\newcommand{\sep}{\textrussian{\,/\,}}
+\newcommand{\vb}[2]{\ar{#2} \sep{} \ar{#1}}
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\normalsize \textbf{Тема №8: Здоровье и тело} (\ar{الصِّحَّةُ وَالْجِسْمُ})}
+	\end{center}
+	
+	\vspace{-0.25cm}
+	
+	\noindent
+	\begin{tabular}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+			>{\centering\arraybackslash}m{4.1cm} | % 2. Мн. число / Масдар
+			>{\centering\arraybackslash}m{4.4cm} | % 3. Ед. число / Глагол
+			>{\raggedright\arraybackslash}m{4.8cm} | % 4. Перевод
+			>{\raggedright\arraybackslash}m{4.6cm}|} % 5. Примечание / Масдар
+		\hline
+		\textbf{№} & 
+		\textbf{Мн. ч. \sep{} Масдар} \newline \scriptsize (\ar{الْجَمْعُ \sep{} الْمَصْدَرُ}) & 
+		\textbf{Ед. ч. \sep{} Глагол} \newline \scriptsize (\ar{الْمُفْرَدُ \sep{} الْفِعْلُ}) & 
+		\textbf{Перевод} & 
+		\textbf{Примечание} \newline \scriptsize (или перевод масдара) \\
+		\hline
+		\hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{1. Части тела и органы} (\ar{أَعْضَاءُ الْجِسْمِ})} \\ \hline
+		1 & \ar{أَجْسَامٌ} & \ar{جِسْمٌ} & тело & \scriptsize син. \ar{جَسَدٌ} (мн. \ar{أَجْسَادٌ}) \\ \hline
+		2 & \ar{رُؤُوسٌ} & \ar{رَأْسٌ} & голова & \scriptsize волосы: \ar{شَعْرٌ} \\ \hline
+		3 & \ar{وُجُوهٌ} & \ar{وَجْهٌ} & лицо & \scriptsize также: сторона, грань \\ \hline
+		4 & \ar{عُيُونٌ} \sep{} \ar{أَعْيُنٌ} & \ar{عَيْنٌ} & глаз & \scriptsize парный орган (жен. рода) \\ \hline
+		5 & \ar{آذَانٌ} & \ar{أُذُنٌ} & ухо & \scriptsize парный орган (жен. рода) \\ \hline
+		6 & \ar{أُنُوفٌ} & \ar{أَنْفٌ} & нос & \scriptsize мужского рода \\ \hline
+		7 & \ar{أَفْوَاهٌ} & \ar{فَمٌ} & рот & \scriptsize губа: \ar{شَفَةٌ} (мн. \ar{شِفَاهٌ}) \\ \hline
+		8 & \ar{أَسْنَانٌ} & \ar{سِنٌّ} & зуб & \scriptsize язык: \ar{لِسَانٌ} (мн. \ar{أَلْسِنَةٌ}) \\ \hline
+		9 & \ar{رِقَابٌ} & \ar{رَقَبَةٌ} & шея & \scriptsize также: \ar{عُنُقٌ} (мн. \ar{أَعْنَاقٌ}) \\ \hline
+		10 & \ar{صُدُورٌ} & \ar{صَدْرٌ} & грудь & \scriptsize спина: \ar{ظَهْرٌ} (мн. \ar{ظُهُورٌ}) \\ \hline
+		11 & \ar{قُلُوبٌ} & \ar{قَلْبٌ} & сердце & \scriptsize — \\ \hline
+		12 & \ar{بُطُونٌ} & \ar{بَطْنٌ} & живот & \scriptsize желудок: \ar{مَعِدَةٌ} \\ \hline
+		13 & \ar{أَيْدٍ} \sep{} \ar{أَيَادٍ} & \ar{يَدٌ} & рука (кисть, вся рука) & \scriptsize парный орган (жен. рода) \\ \hline
+		14 & \ar{أَرْجُلٌ} & \ar{رِجْلٌ} & нога & \scriptsize стопа: \ar{قَدَمٌ} (мн. \ar{أَقْدَامٌ}) \\ \hline
+		15 & \ar{أَصَابِعُ} & \ar{إِصْبَعٌ} & палец & \scriptsize руки или ноги \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{2. Здоровье, болезни и медицина} (\ar{الصِّحَّةُ وَالْأَمْرَاضُ وَالطِّبُّ})} \\ \hline
+		16 & — & \ar{صِحَّةٌ} & здоровье & \scriptsize здоровый: \ar{صَحِيحٌ} \sep{} \ar{سَلِيمٌ} \\ \hline
+		17 & \ar{أَمْرَاضٌ} & \ar{مَرَضٌ} & болезнь & \scriptsize больной: \ar{مَرِيضٌ} (мн. \ar{مَرْضَى}) \\ \hline
+		18 & \ar{آلَامٌ} & \ar{أَلَمٌ} & боль & \scriptsize син. \ar{وَجَعٌ} (мн. \ar{أَوْجَاعٌ}) \\ \hline
+		19 & — & \ar{حُمَّى} & жар, лихорадка & \scriptsize температура: \ar{حَرَارَةٌ} \\ \hline
+		20 & — & \ar{زُكَامٌ} & насморк, простуда & \scriptsize кашель: \ar{سُعَالٌ} \\ \hline
+		21 & \ar{أَدْوِيَةٌ} & \ar{دَوَاءٌ} & лекарство & \scriptsize таблетка: \ar{حَبَّةٌ} (мн. \ar{حُبُوبٌ}) \\ \hline
+		22 & \ar{أَطِبَّاءُ} & \ar{طَبِيبٌ} & врач, доктор & \scriptsize врач-женщина: \ar{طَبِيبَةٌ} \\ \hline
+		23 & \ar{مُمَرِّضُونَ} & \ar{مُمَرِّضٌ} & медбрат & \scriptsize медсестра: \ar{مُمَرِّضَةٌ} \\ \hline
+		24 & \ar{صَيْدَلِيَّاتٌ} & \ar{صَيْدَلِيَّةٌ} & аптека & \scriptsize фармацевт: \ar{صَيْدَلِيٌّ} \\ \hline
+		25 & \ar{وَصَفَاتٌ طِبِّيَّةٌ} & \ar{وَصْفَةٌ طِبِّيَّةٌ} & рецепт (врачебный) & \scriptsize досл. «медицинское описание» \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{3. Глаголы самочувствия и лечения} (\ar{أَفْعَالُ الصِّحَّةِ وَالْعِلَاجِ})} \\ \hline
+		26 & \ar{مَرَضٌ} & \vb{مَرِضَ}{يَمْرَضُ} & болеть, заболевать & \scriptsize болезнь \\ \hline
+		27 & \ar{شِفَاءٌ} & \vb{شَفَى}{يَشْفِي} & исцелять, вылечивать & \scriptsize исцеление, выздоровление \\ \hline
+		28 & \ar{عِلَاجٌ} \sep{} \ar{مُعَالَجَةٌ} & \vb{عَالَجَ}{يُعَالِجُ} & лечить & \scriptsize лечение \\ \hline
+		29 & \ar{فَحْصٌ} & \vb{فَحَصَ}{يَفْحَصُ} & осматривать, обследовать & \scriptsize осмотр, обследование, анализ \\ \hline
+		30 & \ar{شُعُورٌ} & \vb{شَعَرَ}{يَشْعُرُ} & чувствовать, ощущать & \scriptsize чувство, ощущение \\ \hline
+		31 & \ar{تَعَبٌ} & \vb{تَعِبَ}{يَتْعَبُ} & уставать & \scriptsize усталость (уставший: \ar{تَعْبَانُ}) \\ \hline
+		32 & \ar{تَحَسُّنٌ} & \vb{تَحَسَّنَ}{يَتَحَسَّنُ} & улучшаться, поправляться & \scriptsize улучшение \\ \hline
+		33 & \ar{تَنَفُّسٌ} & \vb{تَنَفَّسَ}{يَتَنَفَّسُ} & дышать & \scriptsize дыхание \\ \hline
+		34 & \ar{تَنَاوُلٌ} & \vb{تَنَاوَلَ}{يَتَنَاوَلُ} & принимать (лекарство, пищу) & \scriptsize приём (лекарств, пищи) \\ \hline
+		35 & \ar{حِمَايَةٌ} \sep{} \ar{وِقَايَةٌ} & \vb{حَمَى}{يَحْمِي} & защищать, оберегать & \scriptsize защита, профилактика \\ \hline
+	\end{tabular}
+	
+\end{document}

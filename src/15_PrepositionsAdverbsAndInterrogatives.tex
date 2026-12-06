@@ -1,0 +1,86 @@
+\documentclass[a4paper,12pt,portrait]{article}
+
+\usepackage[portrait, top=0.35cm, bottom=0.35cm, left=0.7cm, right=0.7cm]{geometry}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+% Scale=1.17 дает ~14pt для арабского текста относительно 12pt
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
+
+\usepackage{array}
+
+\renewcommand{\arraystretch}{0.96}
+\setlength{\tabcolsep}{3.5pt}
+
+\newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
+\newcommand{\sep}{\textrussian{\,/\,}}
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\normalsize \textbf{Тема №15: Предлоги, наречия и вопросы} (\ar{حُرُوفُ الْجَرِّ وَالظُّرُوفُ وَالِاسْتِفْهَامُ})}
+	\end{center}
+	
+	\vspace{-0.25cm}
+	
+	\noindent
+	\begin{tabular}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+			>{\centering\arraybackslash}m{3.8cm} | % 2. Антоним / Управление
+			>{\centering\arraybackslash}m{4.4cm} | % 3. Арабское слово
+			>{\raggedright\arraybackslash}m{5.0cm} | % 4. Перевод
+			>{\raggedright\arraybackslash}m{4.7cm}|} % 5. Примечание
+		\hline
+		\textbf{№} & 
+		\textbf{Антоним \sep{} Падеж} \newline \scriptsize (\ar{الضِّدُّ \sep{} الْإِعْرَابُ}) & 
+		\textbf{Слово \sep{} Частица} \newline \scriptsize (\ar{الْكَلِمَةُ \sep{} الْأَدَاةُ}) & 
+		\textbf{Перевод} & 
+		\textbf{Примечание} \newline \scriptsize (и пример употребления) \\
+		\hline
+		\hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{1. Основные предлоги} (\ar{حُرُوفُ الْجَرِّ الْأَسَاسِيَّةُ})} \\ \hline
+		1 & \scriptsize родит. (\ar{مَجْرُورٌ}) & \ar{فِي} & в, внутри & \scriptsize в доме: \ar{فِي الْبَيْتِ} \\ \hline
+		2 & \scriptsize родит. (\ar{مَجْرُورٌ}) & \ar{عَلَى} & на, над, против & \scriptsize на столе: \ar{عَلَى الطَّاوِلَةِ} \\ \hline
+		3 & \ar{إِلَى} & \ar{مِنْ} & из, от, с (откуда) & \scriptsize из школы: \ar{مِنَ الْمَدْرَسَةِ} \\ \hline
+		4 & \ar{مِنْ} & \ar{إِلَى} & в, к, до (куда) & \scriptsize в мечеть: \ar{إِلَى الْمَسْجِدِ} \\ \hline
+		5 & \scriptsize родит. (\ar{مَجْرُورٌ}) & \ar{عَنْ} & о, об, от, про & \scriptsize о книге: \ar{عَنِ الْكِتَابِ} \\ \hline
+		6 & \scriptsize слитно со словом & \ar{بِـ} & с, посредством, в & \scriptsize ручкой: \ar{بِالْقَلَمِ} \\ \hline
+		7 & \scriptsize слитно со словом & \ar{لِـ} & для, у, принадлежит & \scriptsize для друга: \ar{لِلصَّدِيقِ} \\ \hline
+		8 & \scriptsize слитно со словом & \ar{كَـ} & как, подобно & \scriptsize как лев: \ar{كَالْأَسَدِ} \\ \hline
+		9 & \scriptsize родит. (\ar{مَجْرُورٌ}) & \ar{حَتَّى} & до, вплоть до, даже & \scriptsize до утра: \ar{حَتَّى الصَّبَاحِ} \\ \hline
+		10 & \scriptsize родит. (\ar{مَجْرُورٌ}) & \ar{مُنْذُ} & с (какого-то времени) & \scriptsize со вчерашнего дня: \ar{مُنْذُ أَمْسِ} \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{2. Наречия места и времени} (\ar{ظُرُوفُ الْمَكَانِ وَالزَّمَانِ})} \\ \hline
+		11 & \ar{خَلْفَ} \sep{} \ar{وَرَاءَ} & \ar{أَمَامَ} & перед, впереди & \scriptsize перед домом: \ar{أَمَامَ الْبَيْتِ} \\ \hline
+		12 & \ar{أَمَامَ} & \ar{خَلْفَ} \sep{} \ar{وَرَاءَ} & за, позади & \scriptsize за дверью: \ar{خَلْفَ الْبَابِ} \\ \hline
+		13 & \ar{تَحْتَ} & \ar{فَوْقَ} & над, поверх, наверху & \scriptsize над головой: \ar{فَوْقَ الرَّأْسِ} \\ \hline
+		14 & \ar{فَوْقَ} & \ar{تَحْتَ} & под, внизу & \scriptsize под столом: \ar{تَحْتَ الطَّاوِلَةِ} \\ \hline
+		15 & \ar{خَارِجَ} & \ar{دَاخِلَ} & внутри & \scriptsize внутри комнаты: \ar{دَاخِلَ الْغُرْفَةِ} \\ \hline
+		16 & \ar{دَاخِلَ} & \ar{خَارِجَ} & снаружи, вне & \scriptsize вне города: \ar{خَارِجَ الْمَدِينَةِ} \\ \hline
+		17 & \scriptsize идафа (\ar{مُضَافٌ}) & \ar{بَيْنَ} & между, среди & \scriptsize между нами: \ar{بَيْنَنَا} \\ \hline
+		18 & \scriptsize идафа (\ar{مُضَافٌ}) & \ar{عِنْدَ} & у, при, возле & \scriptsize у меня: \ar{عِنْدِي} \\ \hline
+		19 & \scriptsize идафа (\ar{مُضَافٌ}) & \ar{مَعَ} & с, вместе с & \scriptsize с семьёй: \ar{مَعَ الْأُسْرَةِ} \\ \hline
+		20 & \ar{بَعْدَ} & \ar{قَبْلَ} & до, перед (по времени) & \scriptsize до еды: \ar{قَبْلَ الطَّعَامِ} \\ \hline
+		21 & \ar{قَبْلَ} & \ar{بَعْدَ} & после, спустя & \scriptsize после урока: \ar{بَعْدَ الدَّرْسِ} \\ \hline
+		22 & \ar{هُنَاكَ} & \ar{هُنَا} & здесь, тут & \scriptsize там: \ar{هُنَاكَ} \\ \hline
+		23 & \ar{أَبَدًا} & \ar{دَائِمًا} & всегда & \scriptsize иногда: \ar{أَحْيَانًا}, никогда: \ar{أَبَدًا} \\ \hline
+		24 & \ar{كَثِيرًا} & \ar{قَلِيلًا} & мало, немного & \scriptsize много, часто: \ar{كَثِيرًا} \\ \hline
+		25 & \ar{بِبُطْءٍ} & \ar{بِسُرْعَةٍ} & быстро & \scriptsize медленно: \ar{بِبُطْءٍ} \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{3. Вопросительные слова и связки} (\ar{أَدَوَاتُ الِاسْتِفْهَامِ وَالرَّوَابِطُ})} \\ \hline
+		26 & \scriptsize вопрос (да/нет) & \ar{هَلْ} \sep{} \ar{أَ} & ли, разве & \scriptsize ты готов?: \ar{هَلْ أَنْتَ مُسْتَعِدٌّ؟} \\ \hline
+		27 & \scriptsize о неразумном & \ar{مَا} \sep{} \ar{مَاذَا} & что?, какой? & \scriptsize что это?: \ar{مَا هَذَا؟} \\ \hline
+		28 & \scriptsize о разумном & \ar{مَنْ} & кто? & \scriptsize кто ты?: \ar{مَنْ أَنْتَ؟} \\ \hline
+		29 & \scriptsize о месте & \ar{أَيْنَ} & где?, куда? & \scriptsize откуда?: \ar{مِنْ أَيْنَ؟} \\ \hline
+		30 & \scriptsize о времени & \ar{مَتَى} & когда? & \scriptsize когда урок?: \ar{مَتَى الدَّرْسُ؟} \\ \hline
+		31 & \scriptsize о способе/сост. & \ar{كَيْفَ} & как?, каким образом? & \scriptsize как дела?: \ar{كَيْفَ الْحَالُ؟} \\ \hline
+		32 & \scriptsize о причине & \ar{لِمَاذَا} & почему?, зачем? & \scriptsize потому что: \ar{لِأَنَّ} \\ \hline
+		33 & \scriptsize о количестве & \ar{كَمْ} & сколько? & \scriptsize сколько стоит?: \ar{بِكَمْ هَذَا؟} \\ \hline
+		34 & \scriptsize о выборе & \ar{أَيُّ} & какой?, который? & \scriptsize какая книга?: \ar{أَيُّ كِتَابٍ؟} \\ \hline
+		35 & \scriptsize связка/условие & \ar{لَكِنْ} \sep{} \ar{إِذَا} & но / если & \scriptsize и: \ar{وَ}, или: \ar{أَوْ}, затем: \ar{ثُمَّ} \\ \hline
+	\end{tabular}
+	
+\end{document}

@@ -1,0 +1,87 @@
+\documentclass[a4paper,12pt,portrait]{article}
+
+\usepackage[portrait, top=0.35cm, bottom=0.35cm, left=0.7cm, right=0.7cm]{geometry}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+% Scale=1.17 дает ~14pt для арабского текста относительно 12pt
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
+
+\usepackage{array}
+
+\renewcommand{\arraystretch}{0.96}
+\setlength{\tabcolsep}{3.5pt}
+
+\newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
+\newcommand{\sep}{\textrussian{\,/\,}}
+\newcommand{\vb}[2]{\ar{#2} \sep{} \ar{#1}}
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\normalsize \textbf{Тема №14: Природа, животные и растения} (\ar{الطَّبِيعَةُ وَالْحَيَوَانَاتُ وَالنَّبَاتَاتُ})}
+	\end{center}
+	
+	\vspace{-0.25cm}
+	
+	\noindent
+	\begin{tabular}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+			>{\centering\arraybackslash}m{4.1cm} | % 2. Мн. число / Масдар
+			>{\centering\arraybackslash}m{4.4cm} | % 3. Ед. число / Глагол
+			>{\raggedright\arraybackslash}m{4.8cm} | % 4. Перевод
+			>{\raggedright\arraybackslash}m{4.6cm}|} % 5. Примечание / Масдар
+		\hline
+		\textbf{№} & 
+		\textbf{Мн. ч. \sep{} Масдар} \newline \scriptsize (\ar{الْجَمْعُ \sep{} الْمَصْدَرُ}) & 
+		\textbf{Ед. ч. \sep{} Глагол} \newline \scriptsize (\ar{الْمُفْرَدُ \sep{} الْفِعْلُ}) & 
+		\textbf{Перевод} & 
+		\textbf{Примечание} \newline \scriptsize (или перевод масдара) \\
+		\hline
+		\hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{1. Природа и география} (\ar{الطَّبِيعَةُ وَالْجُغْرَافِيَا})} \\ \hline
+		1 & \ar{أَرَاضٍ} & \ar{أَرْضٌ} & земля, суша, территория & \scriptsize женского рода \\ \hline
+		2 & \ar{بِحَارٌ} & \ar{بَحْرٌ} & море & \scriptsize океан: \ar{مُحِيطٌ} (мн. \ar{مُحِيطَاتٌ}) \\ \hline
+		3 & \ar{أَنْهَارٌ} & \ar{نَهْرٌ} & река & \scriptsize ручей: \ar{جَدْوَلٌ} \\ \hline
+		4 & \ar{بُحَيْرَاتٌ} & \ar{بُحَيْرَةٌ} & озеро & \scriptsize уменьшит. от \ar{بَحْرٌ} (море) \\ \hline
+		5 & \ar{جِبَالٌ} & \ar{جَبَلٌ} & гора & \scriptsize холм: \ar{تَلٌّ} (мн. \ar{تِلَالٌ}) \\ \hline
+		6 & \ar{صَحَارٍ} & \ar{صَحْرَاءُ} & пустыня & \scriptsize жен. рода (без танвина) \\ \hline
+		7 & \ar{غَابَاتٌ} & \ar{غَابَةٌ} & лес & \scriptsize — \\ \hline
+		8 & \ar{جُزُرٌ} & \ar{جَزِيرَةٌ} & остров & \scriptsize полуостров: \ar{شِبْهُ جَزِيرَةٍ} \\ \hline
+		9 & \ar{حِجَارَةٌ} & \ar{حَجَرٌ} & камень & \scriptsize песок: \ar{رَمْلٌ} (мн. \ar{رِمَالٌ}) \\ \hline
+		10 & \ar{نُجُومٌ} & \ar{نَجْمٌ} & звезда & \scriptsize также: \ar{كَوْكَبٌ} (планета) \\ \hline
+		11 & \ar{نِيرَانٌ} & \ar{نَارٌ} & огонь, пламя & \scriptsize женского рода \\ \hline
+		12 & \ar{أَهْوِيَةٌ} & \ar{هَوَاءٌ} & воздух & \scriptsize — \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{2. Животные и растения} (\ar{الْحَيَوَانَاتُ وَالنَّبَاتَاتُ})} \\ \hline
+		13 & \ar{حَيَوَانَاتٌ} & \ar{حَيَوَانٌ} & животное & \scriptsize от \ar{حَيَاةٌ} (жизнь) \\ \hline
+		14 & \ar{طُيُورٌ} & \ar{طَيْرٌ} \sep{} \ar{طَائِرٌ} & птица & \scriptsize крыло: \ar{جَنَاحٌ} (мн. \ar{أَجْنِحَةٌ}) \\ \hline
+		15 & \ar{خُيُولٌ} & \ar{حِصَانٌ} & лошадь, конь & \scriptsize собир. \ar{خَيْلٌ} (лошади) \\ \hline
+		16 & \ar{جِمَالٌ} & \ar{جَمَلٌ} & верблюд & \scriptsize верблюдица: \ar{نَاقَةٌ} \\ \hline
+		17 & \ar{أَبْقَارٌ} & \ar{بَقَرَةٌ} & корова & \scriptsize собир. \ar{بَقَرٌ} (круп. рог. скот) \\ \hline
+		18 & \ar{أَغْنَامٌ} & \ar{شَاةٌ} & овца, баран & \scriptsize собир. \ar{غَنَمٌ} (мелкий скот) \\ \hline
+		19 & \ar{كِلَابٌ} & \ar{كَلْبٌ} & собака & \scriptsize щенок: \ar{جَرْوٌ} \\ \hline
+		20 & \ar{قِطَطٌ} & \ar{قِطٌّ} & кот, кошка & \scriptsize кошка: \ar{قِطَّةٌ} \\ \hline
+		21 & \ar{أُسُودٌ} & \ar{أَسَدٌ} & лев & \scriptsize волк: \ar{ذِئْبٌ} (мн. \ar{ذِئَابٌ}) \\ \hline
+		22 & \ar{حَشَرَاتٌ} & \ar{حَشَرَةٌ} & насекомое & \scriptsize пчела: \ar{نَحْلَةٌ}, муравей: \ar{نَمْلَةٌ} \\ \hline
+		23 & \ar{نَبَاتَاتٌ} & \ar{نَبَاتٌ} & растение & \scriptsize от \ar{نَبَتَ} (расти, прорастать) \\ \hline
+		24 & \ar{أَشْجَارٌ} & \ar{شَجَرَةٌ} & дерево & \scriptsize собир. \ar{شَجَرٌ} (деревья) \\ \hline
+		25 & \ar{أَزْهَارٌ} & \ar{زَهْرَةٌ} & цветок & \scriptsize роза: \ar{وَرْدَةٌ} (собир. \ar{وَرْدٌ}) \\ \hline
+		26 & \ar{أَعْشَابٌ} & \ar{عُشْبٌ} & трава & \scriptsize лист (дерева): \ar{وَرَقَةٌ} \\ \hline
+		\multicolumn{5}{|c|}{\footnotesize \textbf{3. Глаголы природы и жизни} (\ar{أَفْعَالُ الطَّبِيعَةِ وَالْحَيَاةِ})} \\ \hline
+		27 & \ar{نُمُوٌّ} & \vb{نَمَا}{يَنْمُو} & расти, развиваться & \scriptsize рост, развитие \\ \hline
+		28 & \ar{إِنْبَاتٌ} & \vb{نَبَتَ}{يَنْبُتُ} & прорастать, всходить & \scriptsize прорастание \\ \hline
+		29 & \ar{زِرَاعَةٌ} & \vb{زَرَعَ}{يَزْرَعُ} & сеять, сажать, выращивать & \scriptsize земледелие, посев \\ \hline
+		30 & \ar{حَصَادٌ} & \vb{حَصَدَ}{يَحْصُدُ} & жать, собирать урожай & \scriptsize жатва, сбор урожая \\ \hline
+		31 & \ar{سَقْيٌ} & \vb{سَقَى}{يَسْقِي} & поливать, поить & \scriptsize полив, поение \\ \hline
+		32 & \ar{طَيَرَانٌ} & \vb{طَارَ}{يَطِيرُ} & летать & \scriptsize полёт \\ \hline
+		33 & \ar{سِبَاحَةٌ} & \vb{سَبَحَ}{يَسْبَحُ} & плавать & \scriptsize плавание \\ \hline
+		34 & \ar{صَيْدٌ} & \vb{صَادَ}{يَصِيدُ} & охотиться, ловить рыбу & \scriptsize охота, рыбалка, добыча \\ \hline
+		35 & \ar{اِشْتِعَالٌ} & \vb{اِشْتَعَلَ}{يَشْتَعِلُ} & гореть, воспламеняться & \scriptsize горение, воспламенение \\ \hline
+	\end{tabular}
+	
+\end{document}

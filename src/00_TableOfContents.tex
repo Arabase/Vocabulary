@@ -1,0 +1,81 @@
+\documentclass[a4paper,12pt,portrait]{article}
+
+\usepackage[portrait, top=0.6cm, bottom=0.6cm, left=0.8cm, right=0.8cm]{geometry}
+
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.15]{Noto Naskh Arabic}
+\usepackage{amssymb}	% Defines \square
+\usepackage{array}
+
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+
+\newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\Large \textbf{Тематический словарь арабского языка}} \\[0.15cm]
+		{\normalsize \ar{الْقَامُوسُ الْمَوْضُوعِيُّ لِلُّغَةِ الْعَرَبِيَّةِ}} \\[0.1cm]
+		{\footnotesize \textit{980 базовых слов, корней, масдаров и сводная таблица 10 пород}}
+	\end{center}
+	
+	\vspace{0.15cm}
+	
+	\noindent
+	\begin{tabular}{|>{\centering\arraybackslash}m{0.8cm} | % №
+			>{\raggedright\arraybackslash}m{6.6cm} | % Русское название
+			>{\raggedleft\arraybackslash}m{6.2cm} | % Арабское название
+			>{\centering\arraybackslash}m{1.5cm} | % Кол-во слов
+			>{\centering\arraybackslash}m{1.3cm} | % Стр.
+			>{\centering\arraybackslash}m{1.2cm}|} % Галочка
+		\hline
+		\textbf{№} & 
+		\textbf{Раздел / Тема} & 
+		\textbf{Название на арабском} & 
+		\textbf{Слов} & 
+		\textbf{Стр.} & 
+		\textbf{Выуч.} \\
+		\hline
+		\hline
+		— & \textbf{Сводная таблица 10 пород} & \ar{الْأَوْزَانُ الْعَشَرَةُ لِلْأَفْعَالِ} & \scriptsize 10 пор. & \scriptsize вкл. & $\square$ \\ \hline
+		\multicolumn{6}{|c|}{\footnotesize \textbf{Часть I. Базовая повседневная лексика (по 1 листу)}} \\ \hline
+		1 & Кухня & \ar{الْمَطْبَخُ} & 28 & 1 & $\square$ \\ \hline
+		2 & Еда и напитки & \ar{الطَّعَامُ وَالشَّرَابُ} & 28 & 2 & $\square$ \\ \hline
+		3 & Дом и быт & \ar{الْبَيْتُ وَالْمَعِيشَةُ} & 35 & 3 & $\square$ \\ \hline
+		4 & Семья и люди & \ar{الْأُسْرَةُ وَالنَّاسُ} & 35 & 4 & $\square$ \\ \hline
+		5 & Одежда и покупки & \ar{الْمَلَابِسُ وَالتَّسَوُّقُ} & 35 & 5 & $\square$ \\ \hline
+		6 & Город и транспорт & \ar{الْمَدِينَةُ وَالْمُوَاصَلَاتُ} & 35 & 6 & $\square$ \\ \hline
+		7 & Время и погода & \ar{الْوَقْتُ وَالطَّقْسُ} & 35 & 7 & $\square$ \\ \hline
+		8 & Здоровье и тело & \ar{الصِّحَّةُ وَالْجِسْمُ} & 35 & 8 & $\square$ \\ \hline
+		9 & Учёба, работа и книги & \ar{الدِّرَاسَةُ وَالْعَمَلُ وَالْكُتُبُ} & 35 & 9 & $\square$ \\ \hline
+		10 & Духовная жизнь и этикет & \ar{الدِّينُ وَالْآدَابُ} & 35 & 10 & $\square$ \\ \hline
+		11 & Базовые глаголы и состояния & \ar{الْأَفْعَالُ الْأَسَاسِيَّةُ وَالْحَالَاتُ} & 35 & 11 & $\square$ \\ \hline
+		12 & Прилагательные и антонимы & \ar{الصِّفَاتُ وَالْأَضْدَادُ} & 35 & 12 & $\square$ \\ \hline
+		13 & Числа, цвета и формы & \ar{الْأَعْدَادُ وَالْأَلْوَانُ وَالْأَشْكَالُ} & 35 & 13 & $\square$ \\ \hline
+		14 & Природа, животные и растения & \ar{الطَّبِيعَةُ وَالْحَيَوَانَاتُ وَالنَّبَاتَاتُ} & 35 & 14 & $\square$ \\ \hline
+		15 & Предлоги, наречия и вопросы & \ar{حُرُوفُ الْجَرِّ وَالظُّرُوفُ وَالِاسْتِفْهَامُ} & 35 & 15 & $\square$ \\ \hline
+		16 & Чувства, характер и эмоции & \ar{الْمَشَاعِرُ وَالطِّبَاعُ وَالْعَوَاطِفُ} & 35 & 16 & $\square$ \\ \hline
+		\multicolumn{6}{|c|}{\footnotesize \textbf{Часть II. Расширенные тематические блоки (по 2-3 листа)}} \\ \hline
+		17 & Медицина и больница & \ar{الطِّبُّ وَالْمُسْتَشْفَى} & 70 & 17–18 & $\square$ \\ \hline
+		18 & Путешествия и аэропорт & \ar{السَّفَرُ وَالْمَطَارُ} & 70 & 19–20 & $\square$ \\ \hline
+		19 & Торговля, финансы и бизнес & \ar{التِّجَارَةُ وَالْمَالُ وَالْأَعْمَالُ} & 70 & 21–22 & $\square$ \\ \hline
+		20 & Компьютер, интернет и технологии & \ar{الْحَاسُوبُ وَالْإِنْتَرْنِتُ وَالتِّقْنِيَةُ} & 70 & 23–24 & $\square$ \\ \hline
+		21 & Общество, новости и право & \ar{الْمُجْتَمَعُ وَالْأَخْبَارُ وَالْقَانُونُ} & 70 & 25–26 & $\square$ \\ \hline
+		22 & Исламские науки и термины & \ar{الْعُلُومُ الشَّرْعِيَّةُ وَالْمُصْطَلَحَاتُ} & 70 & 27–28 & $\square$ \\ \hline
+		\hline
+		\multicolumn{3}{|r|}{\textbf{Итого в сборнике (без учёта таблицы пород):}} & \textbf{966} & \textbf{28 стр.} & — \\ \hline
+	\end{tabular}
+	
+	\vspace{0.2cm}
+	\noindent
+	{\scriptsize \textit{Примечание: Всего в таблицах 966 строк, а с учётом парных синонимов и антонимов в ячейках — более 1100 лексических единиц.}}
+	
+\end{document}
