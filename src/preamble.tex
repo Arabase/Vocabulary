@@ -1,16 +1,15 @@
 \usepackage[portrait, top=0.5cm, bottom=1.0cm, left=0.8cm, right=0.8cm, footskip=0.6cm]{geometry}
-
-\usepackage{polyglossia}
-\setdefaultlanguage{russian}
-\setotherlanguage{arabic}
-
-\usepackage{fontspec}
-\setmainfont{DejaVu Serif}
-\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
-
 \usepackage[unicode, hidelinks, bookmarksnumbered=true]{hyperref}
 \usepackage{array}
 \usepackage{longtable}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+
+\setdefaultlanguage{russian}
+\setotherlanguage{arabic}
+
+\setmainfont{DejaVu Serif}
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.17]{Noto Naskh Arabic}
 
 \renewcommand{\arraystretch}{0.94}
 \setlength{\tabcolsep}{4pt}
@@ -51,7 +50,7 @@
 % #4 — Перевод
 % #5 — Примечание (передавайте --- если примечания нет)
 \newcommand{\vocabentry}[5]{%
-	#1 & \ifnum\strcmp{#2}{---}=0 \textrussian{---}\else\ar{#2}\fi & \ar{#3} & #4 & \scriptsize #5 \\ \hline
+	#1 & \ifnum\strcmp{\detokenize{#2}}{---}=0 \textrussian{---}\else\ar{#2}\fi & \ar{#3} & #4 & \scriptsize #5 \\ \hline
 }
 \newenvironment{vocabtab}{
 	\longtable{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
