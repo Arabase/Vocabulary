@@ -52,13 +52,11 @@
 \newcommand{\vocabentry}[5]{%
 	#1 & \ifnum\strcmp{\detokenize{#2}}{---}=0 \textrussian{---}\else\ar{#2}\fi & \ar{#3} & #4 & \scriptsize #5 \\ \hline
 }
-\newenvironment{vocabtab}{
-	\longtable{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
-			>{\centering\arraybackslash}m{4.1cm} | % 2. Мн. число / Жен. р. / Масдар
-			>{\centering\arraybackslash}m{4.1cm} | % 3. Ед. число / Муж. р. / Глагол
-			>{\raggedright\arraybackslash}m{4.8cm} | % 4. Перевод
-			>{\raggedright\arraybackslash}m{4.8cm}|} % 5. Примечание / Масдар
-	\vocabhead
-}{
-	\endlongtable
-}
+\newcolumntype{V}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+	>{\centering\arraybackslash}m{4.1cm} | % 2. Мн. число / Жен. р. / Масдар
+	>{\centering\arraybackslash}m{4.1cm} | % 3. Ед. число / Муж. р. / Глагол
+	>{\raggedright\arraybackslash}m{4.8cm} | % 4. Перевод
+	>{\raggedright\arraybackslash}m{4.8cm}|} % 5. Примечание / Масдар
+	
+\newenvironment{vocabtab}{\longtable{V}\vocabhead}{\endlongtable}
+\newenvironment{vocabverbtab}{\longtable{V}\vocabverbhead}{\endlongtable}
