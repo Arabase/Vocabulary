@@ -38,6 +38,28 @@
 	\hline
 	\endhead
 }
+\newcommand{\vocabheadvb}{
+	\hline
+	\textbf{№} &
+	\textbf{Масдар} \newline \scriptsize (\ar{الْمَصْدَرُ}) &
+	\textbf{Наст. \sep{} Прош.} \newline \scriptsize (\ar{الْمُضَارِعُ} \sep{} \ar{الْمَاضِي}) &
+	\textbf{Перевод} &
+	\textbf{Примечание} \newline \scriptsize (перевод масдара, управление) \\
+	\hline
+	\hline
+	\endhead
+}
+\newcommand{\vocabheadadv}{
+	\hline
+	\textbf{№} &
+	\textbf{Антоним \sep{} Падеж} \newline \scriptsize (\ar{الضِّدُّ} \sep{} \ar{الْإِعْرَابُ}) &
+	\textbf{Слово \sep{} Частица} \newline \scriptsize (\ar{الْكَلِمَةُ} \sep{} \ar{الْحَرْفُ}) &
+	\textbf{Перевод} &
+	\textbf{Примечание} \newline \scriptsize (и пример употребления) \\
+	\hline
+	\hline
+	\endhead
+}
 \newcommand{\vocabsec}[2]{
 	\multicolumn{5}{|c|}{
 		\small \textbf{#1} (\ar{#2})
@@ -59,4 +81,5 @@
 	>{\raggedright\arraybackslash}m{4.8cm}|} % 5. Примечание / Масдар
 	
 \newenvironment{vocabtab}{\longtable{V}\vocabhead}{\endlongtable}
-\newenvironment{vocabverbtab}{\longtable{V}\vocabverbhead}{\endlongtable}
+\newenvironment{vocabtabvb}{\longtable{V}\vocabheadvb}{\endlongtable}
+\newenvironment{vocabtabadv}{\longtable{V}\vocabheadadv}{\endlongtable}
