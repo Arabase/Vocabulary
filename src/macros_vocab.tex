@@ -1,0 +1,64 @@
+\newcommand{\vocabtheme}[3]{
+	\phantomsection%
+	\addcontentsline{toc}{section}{Тема №#1: #2 (\texorpdfstring{\textarabic{#3}}{#3})}%
+	\begin{center}
+		{\large \textbf{Тема №#1: #2} (\ar{#3})}
+	\end{center}
+	\vspace{-0.2cm}
+}
+\newcommand{\vocabhead}{
+	\hline
+	\textbf{№} & 
+	\textbf{Мн. ч. \sep{} Жен. р. \sep{} Масдар} \newline \scriptsize (\ar{الْجَمْعُ} \sep{} \ar{الْمُؤَنَّثُ} \sep{} \ar{الْمَصْدَرُ}) & 
+	\textbf{Ед. ч. \sep{} Муж. р. \sep{} Глагол} \newline \scriptsize (\ar{الْمُفْرَدُ} \sep{} \ar{الْمُذَكَّرُ} \sep{} \ar{الْفِعْلُ}) & 
+	\textbf{Перевод} & 
+	\textbf{Примечание} \newline \scriptsize (или перевод масдара) \\
+	\hline
+	\hline
+	\endhead
+}
+\newcommand{\vocabheadvb}{
+	\hline
+	\textbf{№} &
+	\textbf{Масдар} \newline \scriptsize (\ar{الْمَصْدَرُ}) &
+	\textbf{Наст. \sep{} Прош.} \newline \scriptsize (\ar{الْمُضَارِعُ} \sep{} \ar{الْمَاضِي}) &
+	\textbf{Перевод} &
+	\textbf{Примечание} \newline \scriptsize (перевод масдара, управление) \\
+	\hline
+	\hline
+	\endhead
+}
+\newcommand{\vocabheadadv}{
+	\hline
+	\textbf{№} &
+	\textbf{Антоним \sep{} Падеж} \newline \scriptsize (\ar{الضِّدُّ} \sep{} \ar{الْإِعْرَابُ}) &
+	\textbf{Слово \sep{} Частица} \newline \scriptsize (\ar{الْكَلِمَةُ} \sep{} \ar{الْحَرْفُ}) &
+	\textbf{Перевод} &
+	\textbf{Примечание} \newline \scriptsize (и пример употребления) \\
+	\hline
+	\hline
+	\endhead
+}
+\newcommand{\vocabsec}[2]{
+	\multicolumn{5}{|c|}{
+		\small \textbf{#1} (\ar{#2})
+	} \\ \hline
+}
+% Универсальный макрос строки словаря:
+% #1 — Номер строки
+% #2 — Мн. ч. / Жен. р. / Масдар (передавайте --- если формы нет)
+% #3 — Ед. ч. / Муж. р. / Глагол
+% #4 — Перевод
+% #5 — Примечание (передавайте --- если примечания нет)
+\newcommand{\vocabentry}[5]{%
+	#1 & \ifnum\strcmp{\detokenize{#2}}{---}=0 \textrussian{---}\else\ar{#2}\fi & \ar{#3} & #4 & \scriptsize #5 \\ \hline
+}
+\newcolumntype{V}{|>{\centering\arraybackslash}m{0.6cm} | % 1. №
+	>{\centering\arraybackslash}m{4.1cm} | % 2. Мн. число / Жен. р. / Масдар
+	>{\centering\arraybackslash}m{4.1cm} | % 3. Ед. число / Муж. р. / Глагол
+	>{\raggedright\arraybackslash}m{4.8cm} | % 4. Перевод
+	>{\raggedright\arraybackslash}m{4.8cm}|} % 5. Примечание / Масдар
+	
+\newenvironment{vocabtab}{\longtable{V}\vocabhead}{\endlongtable}
+\newenvironment{vocabtabvb}{\longtable{V}\vocabheadvb}{\endlongtable}
+\newenvironment{vocabtabadv}{\longtable{V}\vocabheadadv}{\endlongtable}
