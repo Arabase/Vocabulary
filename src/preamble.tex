@@ -144,3 +144,25 @@
 	\end{center}
 	\vspace{-0.1cm}%
 }
+
+% В src/macros_ex.tex:
+\newcommand{\exmix}[4]{%
+  \phantomsection%
+  \addcontentsline{toc}{subsection}{Смешанный блок №#1 (Темы #3): #2}%
+  \begin{center}
+    {\large \textbf{Смешанный блок №#1: #2} (\ar{#4})} \\[0.05cm]
+    {\footnotesize \textit{Использованные темы: №#3}}
+  \end{center}
+  \vspace{-0.1cm}%
+}
+
+% В src/macros_key.tex:
+\newcommand{\keymix}[4]{%
+  \phantomsection%
+  \addcontentsline{toc}{subsection}{Ключи (Смешанный блок №#1): #2}%
+  \begin{center}
+    {\large \textbf{Ключи к смешанному блоку №#1: #2} (\ar{#4})} \\[0.05cm]
+    {\footnotesize \textit{Использованные темы: №#3}}
+  \end{center}
+  \vspace{-0.1cm}%
+}
