@@ -1,0 +1,19 @@
+% Заголовок блока ключей
+\newcommand{\keytheme}[3]{%
+	\phantomsection%
+	\addcontentsline{toc}{subsection}{Ключи №#1: #2}%
+	\begin{center}
+		{\large \textbf{Ключи к практикуму №#1: #2} (\ar{#3})}
+	\end{center}
+	\vspace{-0.1cm}%
+}
+
+\newcommand{\keymix}[4]{%
+  \phantomsection%
+  \addcontentsline{toc}{subsection}{Ключи (Смешанный блок №#1): #2}%
+  \begin{center}
+    {\large \textbf{Ключи к смешанному блоку №#1: #2} (\ar{#4})} \\[0.05cm]
+    {\footnotesize \textit{Использованные темы: №#3}}
+  \end{center}
+  \vspace{-0.1cm}%
+}

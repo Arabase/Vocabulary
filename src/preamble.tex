@@ -1,5 +1,6 @@
 \usepackage[portrait, top=0.5cm, bottom=1.0cm, left=0.8cm, right=0.8cm, footskip=0.6cm]{geometry}
 \usepackage[unicode, hidelinks, bookmarksnumbered=true]{hyperref}
+\usepackage{bookmark}
 \usepackage{array}
 \usepackage{longtable}
 \usepackage{fontspec}
@@ -15,6 +16,21 @@
 
 \renewcommand{\arraystretch}{0.94}
 \setlength{\tabcolsep}{4pt}
+
+\newcommand{\partpage}[3]{%
+	\clearpage
+	\thispagestyle{empty}
+	\phantomsection
+	\addcontentsline{toc}{part}{#1. #2 (\texorpdfstring{\textarabic{#3}}{#3})}%
+	\vspace*{\fill}
+	\begin{center}
+		{\LARGE \textbf{#1}} \\[0.4cm]
+		{\Huge \textbf{#2}} \\[0.4cm]
+		{\Large \ar{#3}}
+	\end{center}
+	\vspace*{\fill}
+	\clearpage
+}
 
 \newcommand{\ar}[1]{\textarabic{\textbf{#1}}}
 \newcommand{\sep}{\textrussian{\,/\,}}
@@ -100,7 +116,7 @@
 % Заголовок блока упражнений
 \newcommand{\extheme}[3]{%
 	\phantomsection%
-	\addcontentsline{toc}{subsection}{Практикум №#1: #2}%
+	\addcontentsline{toc}{section}{Практикум №#1: #2}%
 	\begin{center}
 		{\large \textbf{Практикум №#1: #2} (\ar{#3})}
 	\end{center}
@@ -115,14 +131,14 @@
 	\par\vspace{0.1cm}%
 }
 
-% Предложение на арабском: \exar[1]{текст} (с номером) или \exar{текст} (без номера)
+% Предложение на арабском: \exar[1]{текст} (с номером справа) или \exar{текст} (без номера)
 \newcommand{\exar}[2][]{%
 	\if\relax\detokenize{#1}\relax
-	\noindent\begin{minipage}{\textwidth}\raggedleft\ar{#2}\end{minipage}\par\vspace{0.15cm}%
+		\noindent\begin{minipage}{\textwidth}\raggedleft\ar{#2}\end{minipage}\par\vspace{0.15cm}%
 	\else
-	\noindent\begin{tabular}{@{}p{0.75cm}@{}p{\dimexpr\textwidth-0.75cm\relax}@{}}
-		\textbf{#1.} & \raggedleft\arraybackslash\ar{#2}
-	\end{tabular}\par\vspace{0.12cm}%
+		\noindent\begin{tabular}{@{}p{\dimexpr\textwidth-0.75cm\relax}@{}p{0.75cm}@{}}
+			\raggedleft\arraybackslash\ar{#2} & \raggedleft\arraybackslash\textbf{.#1}
+		\end{tabular}\par\vspace{0.12cm}%
 	\fi
 }
 
@@ -138,7 +154,7 @@
 }% Заголовок блока ключей
 \newcommand{\keytheme}[3]{%
 	\phantomsection%
-	\addcontentsline{toc}{subsection}{Ключи №#1: #2}%
+	\addcontentsline{toc}{section}{Ключи №#1: #2}%
 	\begin{center}
 		{\large \textbf{Ключи к практикуму №#1: #2} (\ar{#3})}
 	\end{center}
@@ -148,9 +164,9 @@
 % В src/macros_ex.tex:
 \newcommand{\exmix}[4]{%
   \phantomsection%
-  \addcontentsline{toc}{subsection}{Смешанный блок №#1 (Темы #3): #2}%
+  \addcontentsline{toc}{section}{Практикум блок №#1 (Темы #3): #2}%
   \begin{center}
-    {\large \textbf{Смешанный блок №#1: #2} (\ar{#4})} \\[0.05cm]
+    {\large \textbf{Практикум блок №#1: #2} (\ar{#4})} \\[0.05cm]
     {\footnotesize \textit{Использованные темы: №#3}}
   \end{center}
   \vspace{-0.1cm}%
@@ -159,9 +175,9 @@
 % В src/macros_key.tex:
 \newcommand{\keymix}[4]{%
   \phantomsection%
-  \addcontentsline{toc}{subsection}{Ключи (Смешанный блок №#1): #2}%
+  \addcontentsline{toc}{section}{Ключи (Практикум блок №#1): #2}%
   \begin{center}
-    {\large \textbf{Ключи к смешанному блоку №#1: #2} (\ar{#4})} \\[0.05cm]
+    {\large \textbf{Ключи к практикуму блоку №#1: #2} (\ar{#4})} \\[0.05cm]
     {\footnotesize \textit{Использованные темы: №#3}}
   \end{center}
   \vspace{-0.1cm}%
